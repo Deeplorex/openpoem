@@ -1,0 +1,231 @@
+{
+  "schema_version": "0.1.0",
+  "package_id": "tang-dufu-denggao",
+  "package_version": "0.1.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "《登高》开放诗词数据包最小示例，演示底本说明、简繁正文、意境与研校问题。",
+    "declared_ai_assistance": false
+  },
+  "poem": {
+    "poem_id": "tang-dufu-denggao",
+    "title": "登高",
+    "author": {
+      "name": "杜甫",
+      "dynasty": "唐",
+      "author_id": "tang-dufu"
+    },
+    "genre": "七言律诗",
+    "language": "zh",
+    "tags": [
+      "autumn",
+      "river",
+      "regulated-verse"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-quan-tang-shi-sample",
+    "witnesses": [
+      {
+        "witness_id": "witness-quan-tang-shi-sample",
+        "title": "《全唐诗》所收《登高》示例采用文本",
+        "source_refs": [
+          "source-quan-tang-shi-sample"
+        ],
+        "date_note": "示例数据，正式发布前须由编辑补充具体版本、卷次或页码。",
+        "responsibility": "响古开放数据规范示例维护者录入，尚待正式底本复核。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "示例以常见通行文字分为八行；底本信息未完成正式复核，因此只能作为 Schema 示例，不能直接作为平台正式文本发布。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "风急天高猿啸哀",
+        "zh_hans": "风急天高猿啸哀",
+        "zh_hant": "風急天高猿嘯哀"
+      },
+      {
+        "line_id": "l02",
+        "base": "渚清沙白鸟飞回",
+        "zh_hans": "渚清沙白鸟飞回",
+        "zh_hant": "渚清沙白鳥飛回"
+      },
+      {
+        "line_id": "l03",
+        "base": "无边落木萧萧下",
+        "zh_hans": "无边落木萧萧下",
+        "zh_hant": "無邊落木蕭蕭下"
+      },
+      {
+        "line_id": "l04",
+        "base": "不尽长江滚滚来",
+        "zh_hans": "不尽长江滚滚来",
+        "zh_hant": "不盡長江滾滾來"
+      },
+      {
+        "line_id": "l05",
+        "base": "万里悲秋常作客",
+        "zh_hans": "万里悲秋常作客",
+        "zh_hant": "萬里悲秋常作客"
+      },
+      {
+        "line_id": "l06",
+        "base": "百年多病独登台",
+        "zh_hans": "百年多病独登台",
+        "zh_hant": "百年多病獨登臺"
+      },
+      {
+        "line_id": "l07",
+        "base": "艰难苦恨繁霜鬓",
+        "zh_hans": "艰难苦恨繁霜鬓",
+        "zh_hant": "艱難苦恨繁霜鬢"
+      },
+      {
+        "line_id": "l08",
+        "base": "潦倒新停浊酒杯",
+        "zh_hans": "潦倒新停浊酒杯",
+        "zh_hant": "潦倒新停濁酒杯"
+      }
+    ],
+    "script_review": {
+      "status": "reviewed",
+      "reviewer_contributor_ids": [
+        "resona-example-editor"
+      ],
+      "note": "仅确认示例中的简繁对应关系；不代表底本、异文和标点已经完成正式审校。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "唐代宗大历年间",
+      "place": "夔州一带",
+      "life_stage": "晚年漂泊时期",
+      "source_ids": [
+        "source-context-sample"
+      ]
+    },
+    "weather_season_tags": [
+      "autumn",
+      "wind"
+    ],
+    "geography_space_tags": [
+      "river",
+      "high-platform"
+    ],
+    "era_atmosphere_tags": [
+      "late-tang"
+    ],
+    "mindset_spirit_tags": [
+      "sorrow",
+      "perseverance"
+    ],
+    "mood_interpretation": "以高秋江峡、晚年多病与长期漂泊共同约束意境；这是编辑性解释，不替代学术论证。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-high-autumn-river",
+        "name": "高秋江峡",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "autumn",
+          "wind",
+          "river"
+        ],
+        "palette": [
+          "ink-gray",
+          "cold-gold",
+          "river-blue"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式关闭落叶位移和江面快速反光；环境声提供文字说明。",
+        "interpretation_note": "主题用于增强时代与情绪入口，不表示对历史现场的复原。"
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "诗人登高所见的秋江景象，与晚年漂泊、多病和家国感受相互交织。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "以急风、高天和猿声建立高秋江峡的开阔与悲凉。",
+        "source_ids": [
+          "source-context-sample"
+        ]
+      }
+    ],
+    "key_images": [
+      "急风高天",
+      "落木长江",
+      "独登高台"
+    ],
+    "cultural_concepts": [
+      "登高传统",
+      "悲秋意象"
+    ],
+    "why_it_matters_today": "它把个人身体处境、漂泊经验和辽阔自然压缩在严整诗律中，仍能帮助今天的读者理解人在困境中如何观看世界。"
+  },
+  "collation": {
+    "evidence": [],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-base-witness-detail",
+        "asset_type": "text",
+        "asset_id": "tang-dufu-denggao",
+        "summary": "示例尚未给出可供正式发布的具体底本版本、卷次或页码。",
+        "requested_contribution": "请依据可靠整理本或可授权数字来源补充正式底本信息并复核正文。",
+        "priority": "high"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "杜甫《登高》；示例录入与简繁整理见本数据包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；正式平台发布仍须核查所采用现代整理本、标点和数字来源的权利边界。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA Open Poem Package 示例贡献者",
+      "permission_note": "允许复制、修改和导入结构化示例数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-example-editor",
+        "display_name": "响古示例维护者",
+        "role": "editor",
+        "identity_note": "仅维护开放数据格式示例，不构成专家审校身份。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-quan-tang-shi-sample",
+        "citation": "《全唐诗》所收《登高》；当前仅作格式示例，正式版本信息待补。",
+        "note": "不可据此条示例来源直接认定平台底本。"
+      },
+      {
+        "source_id": "source-context-sample",
+        "citation": "《登高》创作背景的通行说明；当前仅作结构示例，正式发布前须补充可靠参考。",
+        "note": "处境与心境内容按编辑性解释处理。"
+      }
+    ],
+    "created_at": "2026-07-25T00:00:00+08:00",
+    "updated_at": "2026-07-25T00:00:00+08:00",
+    "change_note": "创建 v0.1 最小示例。"
+  }
+}

@@ -1,0 +1,44 @@
+name: 纠错与补充
+description: 报告正文、简繁、异文、读音、翻译、来源或授权问题
+title: "[Correction] "
+labels:
+  - correction
+body:
+  - type: input
+    id: package
+    attributes:
+      label: 数据包
+      placeholder: tang-dufu-denggao
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 类型
+      options:
+        - 底本或正文
+        - 简体/繁体
+        - 异文或字形
+        - 现代普通话
+        - 历史音与依据
+        - 意境与作者处境
+        - 注释或翻译
+        - 来源或授权
+        - Schema 或工具
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题
+      description: 指出具体字段、行号或资产。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 提供书目信息、链接和理由。
+    validations:
+      required: true
+

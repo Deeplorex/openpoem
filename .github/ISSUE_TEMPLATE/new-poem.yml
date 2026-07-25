@@ -1,0 +1,33 @@
+name: 新诗词建议
+description: 建议新增一首诗词，但尚未准备完整数据包
+title: "[Poem] "
+labels:
+  - poem-proposal
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 作品
+      placeholder: 作者《作品名》
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 收录理由
+      description: 说明其文化、学习、声音、字形或意境价值。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 可用来源
+      description: 提供底本、选本或可靠数字来源线索。
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: 权利风险
+      description: 说明现代整理、译文、音频、图片等是否涉及授权。
+
