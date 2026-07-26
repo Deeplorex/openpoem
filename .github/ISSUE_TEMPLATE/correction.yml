@@ -1,5 +1,5 @@
-name: 纠错与补充
-description: 报告正文、简繁、异文、读音、翻译、来源或授权问题
+name: 纠错与补充（简体中文，默认）
+description: 使用简体中文报告正文、简繁、异文、读音、翻译、来源或授权问题
 title: "[Correction] "
 labels:
   - correction
@@ -41,4 +41,3 @@ body:
       description: 提供书目信息、链接和理由。
     validations:
       required: true
-

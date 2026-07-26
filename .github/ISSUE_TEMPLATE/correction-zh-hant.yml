@@ -1,0 +1,43 @@
+name: 糾錯與補充（繁體中文）
+description: 使用繁體中文回報正文、簡繁、異文、讀音、翻譯、來源或授權問題
+title: "[Correction] "
+labels:
+  - correction
+body:
+  - type: input
+    id: package
+    attributes:
+      label: 資料包
+      placeholder: tang-dufu-denggao
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 類型
+      options:
+        - 底本或正文
+        - 簡體／繁體
+        - 異文或字形
+        - 現代普通話
+        - 歷史音與依據
+        - 意境與作者處境
+        - 註釋或翻譯
+        - 來源或授權
+        - Schema 或工具
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 問題
+      description: 指出具體欄位、行號或資產。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 證據
+      description: 提供書目資訊、連結和理由。
+    validations:
+      required: true

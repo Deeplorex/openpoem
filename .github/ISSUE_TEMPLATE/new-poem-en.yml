@@ -1,0 +1,32 @@
+name: New poem proposal (English)
+description: Propose a poem in English when a complete data package is not ready
+title: "[Poem] "
+labels:
+  - poem-proposal
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Work
+      placeholder: Author, “Title”
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for inclusion
+      description: Explain its cultural, learning, sound, glyph, or scene value.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Available sources
+      description: Provide leads to source editions, anthologies, or reliable digital sources.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights risks
+      description: Describe any permissions needed for modern editions, translations, audio, images, or other assets.

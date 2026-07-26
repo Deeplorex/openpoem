@@ -1,5 +1,9 @@
 # 响古开放诗词数据包与导入标准
 
+[简体中文](spec.md) · [繁體中文](spec.zh-Hant.md) · [English](spec.en.md)
+
+> 默认语言：简体中文。本规范的三个语言版本应保持相同的字段含义；机器可读 Schema 是结构校验依据。
+
 版本：v0.1  
 日期：2026-07-25  
 英文标识：ResonA Open Poem Package，简称 ROPP

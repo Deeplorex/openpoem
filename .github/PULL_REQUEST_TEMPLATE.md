@@ -1,3 +1,5 @@
+<!-- 默认模板：简体中文。繁體中文见 PULL_REQUEST_TEMPLATE/zh-hant.md；English: PULL_REQUEST_TEMPLATE/en.md。 -->
+
 ## 提交类型
 
 - [ ] 新诗词数据包
@@ -35,4 +37,3 @@
 - [ ] 稳定 ID、内部引用、简繁正文和许可引用通过检查。
 
 > Pull Request 合并只表示进入开放候选数据集，不代表响古平台发布、推荐或学术认定。
-

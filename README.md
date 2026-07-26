@@ -1,5 +1,9 @@
 # OpenPoem
 
+[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
+
+> 默认语言：简体中文。无语言后缀的文档是默认入口。
+
 OpenPoem 是一个开放、可校验、可追溯的中国古典诗词数据社区。
 
 项目使用 ResonA Open Poem Package（ROPP）描述单首诗词的：
@@ -63,7 +67,7 @@ node tools/validate.mjs poems/tang/dufu/denggao/poem.json
 ## 当前规范
 
 - ROPP Schema：`0.1.0`
-- 规范：[docs/spec.md](docs/spec.md)
+- 规范：[简体中文](docs/spec.md) · [繁體中文](docs/spec.zh-Hant.md) · [English](docs/spec.en.md)
 - Schema：[schema/v0.1/poem-package.schema.json](schema/v0.1/poem-package.schema.json)
 
 `0.x` 为试行阶段。破坏性修改会提供迁移说明，不静默改变既有字段含义。
@@ -80,6 +84,6 @@ node tools/validate.mjs poems/tang/dufu/denggao/poem.json
 
 - 新诗提交：Pull Request。
 - 纠错与资料补充：Issue 或 Pull Request。
-- 安全问题：参见 [SECURITY.md](SECURITY.md)。
-- 行为规范：参见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
-
+- 贡献指南：[简体中文](CONTRIBUTING.md) · [繁體中文](CONTRIBUTING.zh-Hant.md) · [English](CONTRIBUTING.en.md)。
+- 安全政策：[简体中文](SECURITY.md) · [繁體中文](SECURITY.zh-Hant.md) · [English](SECURITY.en.md)。
+- 行为规范：[简体中文](CODE_OF_CONDUCT.md) · [繁體中文](CODE_OF_CONDUCT.zh-Hant.md) · [English](CODE_OF_CONDUCT.en.md)。

@@ -1,0 +1,43 @@
+name: Correction or addition (English)
+description: Report text, script, variant, pronunciation, translation, source, or rights issues in English
+title: "[Correction] "
+labels:
+  - correction
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package
+      placeholder: tang-dufu-denggao
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Source edition or poem text
+        - Simplified or Traditional Chinese
+        - Textual variant or glyph
+        - Modern Mandarin
+        - Historical pronunciation and evidence
+        - Scene or poet context
+        - Annotation or translation
+        - Source or rights
+        - Schema or tooling
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Identify the specific field, line, or asset.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Provide bibliographic information, links, and reasoning.
+    validations:
+      required: true

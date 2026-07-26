@@ -1,6 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security vulnerability
+  - name: 安全漏洞（Security vulnerability）
     url: https://github.com/Deeplorex/openpoem/security/advisories/new
-    about: Please report security vulnerabilities privately.
-
+    about: 请通过私密渠道报告安全漏洞。Please report security vulnerabilities privately.

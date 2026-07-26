@@ -1,0 +1,32 @@
+name: 新詩詞建議（繁體中文）
+description: 使用繁體中文建議新增一首詩詞，但尚未準備完整資料包
+title: "[Poem] "
+labels:
+  - poem-proposal
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 作品
+      placeholder: 作者《作品名》
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 收錄理由
+      description: 說明其文化、學習、聲音、字形或意境價值。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 可用來源
+      description: 提供底本、選本或可靠數位來源線索。
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: 權利風險
+      description: 說明現代整理、譯文、音訊、圖片等是否涉及授權。

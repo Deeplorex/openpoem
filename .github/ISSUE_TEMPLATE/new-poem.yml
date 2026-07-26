@@ -1,5 +1,5 @@
-name: 新诗词建议
-description: 建议新增一首诗词，但尚未准备完整数据包
+name: 新诗词建议（简体中文，默认）
+description: 使用简体中文建议新增一首诗词，但尚未准备完整数据包
 title: "[Poem] "
 labels:
   - poem-proposal
@@ -30,4 +30,3 @@ body:
     attributes:
       label: 权利风险
       description: 说明现代整理、译文、音频、图片等是否涉及授权。
-
