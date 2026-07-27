@@ -90,6 +90,19 @@ test("embeds Theme Prompt Package v1 in a ROPP 0.2 theme", async () => {
       line_ids: ["l01"]
     }
   ];
+  const segmentId = promptPackage.semantic_segments[0].segment_id;
+  for (const prompt of [
+    ...promptPackage.image_prompts,
+    ...promptPackage.soundscape_prompts
+  ]) {
+    prompt.source_segment_ids = [segmentId];
+    prompt.source_line_ids = ["l01"];
+    prompt.content_anchors = ["风急天高", "猿啸哀"];
+    prompt.grounding_note =
+      "“风急天高”与“猿啸哀”均直接来自所列诗句 l01，提示词只据此建立候选画面与声音。";
+    prompt.prompt +=
+      " 内容必须明确响应“风急天高”与“猿啸哀”，不得替换成通用古风素材。";
+  }
   poemPackage.schema_version = "0.2.0";
   poemPackage.package_version = "0.2.0";
   poemPackage.scene = {
@@ -119,6 +132,8 @@ test("embeds Theme Prompt Package v1 in a ROPP 0.2 theme", async () => {
 test("keeps all 32 starter poems production-complete for ROPP 0.2", async () => {
   const poemFiles = await discoverPoemFiles(path.join(repoRoot, "poems"));
   assert.equal(poemFiles.length, 32);
+  const promptFingerprints = new Map();
+  let promptCount = 0;
 
   for (const poemFile of poemFiles) {
     const pkg = JSON.parse(await readFile(poemFile, "utf8"));
@@ -165,5 +180,33 @@ test("keeps all 32 starter poems production-complete for ROPP 0.2", async () => 
     );
     assert.ok(promptPackage.soundscape_prompts.length >= 1, poemFile);
     assert.ok(promptPackage.review_checklist.length >= 7, poemFile);
+    for (const prompt of [
+      ...promptPackage.image_prompts,
+      ...promptPackage.soundscape_prompts
+    ]) {
+      promptCount += 1;
+      assert.ok(prompt.source_segment_ids.length >= 1, poemFile);
+      assert.ok(prompt.source_line_ids.length >= 1, poemFile);
+      assert.ok(prompt.content_anchors.length >= 2, poemFile);
+      for (const anchor of prompt.content_anchors) {
+        assert.ok(prompt.prompt.includes(anchor), `${poemFile}: ${anchor}`);
+        assert.ok(
+          prompt.grounding_note.includes(anchor),
+          `${poemFile}: ${anchor}`
+        );
+      }
+      const fingerprint = prompt.prompt
+        .replaceAll(pkg.poem.title, "")
+        .replaceAll(pkg.poem.author.name, "")
+        .replaceAll(pkg.scene.themes[0].name, "")
+        .replace(/[\p{P}\p{S}\s]/gu, "");
+      assert.equal(
+        promptFingerprints.get(fingerprint),
+        undefined,
+        `${poemFile}: generic duplicate of ${promptFingerprints.get(fingerprint)}`
+      );
+      promptFingerprints.set(fingerprint, poemFile);
+    }
   }
+  assert.ok(promptCount >= 160);
 });

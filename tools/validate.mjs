@@ -297,6 +297,9 @@ function semanticValidation(pkg) {
   const promptPackageIds = new Set();
   const promptIds = new Set();
   const promptKinds = new Map();
+  const linesById = new Map(
+    (pkg.text?.lines ?? []).map((item) => [item.line_id, item])
+  );
 
   function requireRef(id, set, label) {
     if (id && !set.has(id)) errors.push(`unresolved ${label} reference: ${id}`);
@@ -376,7 +379,9 @@ function semanticValidation(pkg) {
     for (const id of promptPackage.source_line_ids ?? []) {
       requireRef(id, lineIds, "theme prompt source line");
     }
+    const segmentsById = new Map();
     for (const segment of promptPackage.semantic_segments ?? []) {
+      segmentsById.set(segment.segment_id, segment);
       for (const id of segment.line_ids ?? []) {
         requireRef(id, lineIds, "theme semantic segment line");
         if (!promptSourceLineIds.has(id)) {
@@ -394,9 +399,91 @@ function semanticValidation(pkg) {
         );
       }
     }
+    const groundingEvidence = promptGroundingEvidence(pkg, theme);
+    const validatePromptGrounding = (prompt, kind) => {
+      const selectedSegmentLineIds = new Set();
+      for (const id of prompt.source_segment_ids ?? []) {
+        const segment = segmentsById.get(id);
+        if (!segment) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} has unresolved source segment ${id}`
+          );
+          continue;
+        }
+        for (const lineId of segment.line_ids ?? []) {
+          selectedSegmentLineIds.add(lineId);
+        }
+      }
+      for (const id of prompt.source_line_ids ?? []) {
+        requireRef(id, lineIds, `${kind} prompt source line`);
+        if (!promptSourceLineIds.has(id)) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} line ${id} is not declared in prompt source_line_ids`
+          );
+        }
+        if (!selectedSegmentLineIds.has(id)) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} line ${id} is not covered by its source segments`
+          );
+        }
+      }
+      const normalizedPrompt = normalizeGroundingText(prompt.prompt);
+      const normalizedNote = normalizeGroundingText(prompt.grounding_note);
+      for (const anchor of prompt.content_anchors ?? []) {
+        const normalizedAnchor = normalizeGroundingText(anchor);
+        if (
+          normalizedAnchor.length < 2 ||
+          !groundingEvidence.some(
+            (item) =>
+              item.includes(normalizedAnchor) ||
+              normalizedAnchor.includes(item)
+          )
+        ) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} anchor is not grounded in poem evidence: ${anchor}`
+          );
+        }
+        if (!normalizedPrompt.includes(normalizedAnchor)) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} does not use content anchor: ${anchor}`
+          );
+        }
+        if (!normalizedNote.includes(normalizedAnchor)) {
+          errors.push(
+            `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} grounding_note does not explain anchor: ${anchor}`
+          );
+        }
+      }
+      if (
+        kind === "image" &&
+        normalizeGroundingText(prompt.prompt).length < 120
+      ) {
+        errors.push(
+          `theme ${theme.theme_id}: image prompt ${prompt.prompt_id} is too short for a production brief`
+        );
+      }
+      if (
+        kind === "soundscape" &&
+        normalizeGroundingText(prompt.prompt).length < 80
+      ) {
+        errors.push(
+          `theme ${theme.theme_id}: soundscape prompt ${prompt.prompt_id} is too short for a production brief`
+        );
+      }
+      if (
+        (prompt.source_line_ids ?? []).some(
+          (id) => !linesById.has(id)
+        )
+      ) {
+        errors.push(
+          `theme ${theme.theme_id}: ${kind} prompt ${prompt.prompt_id} has unavailable source text`
+        );
+      }
+    };
     for (const prompt of promptPackage.image_prompts ?? []) {
       promptIds.add(prompt.prompt_id);
       promptKinds.set(prompt.prompt_id, "image");
+      validatePromptGrounding(prompt, "image");
       if (prompt.output_asset_id) {
         requireRef(prompt.output_asset_id, assetIds, "generated output asset");
         if (assetsById.get(prompt.output_asset_id)?.kind !== "image") {
@@ -409,6 +496,7 @@ function semanticValidation(pkg) {
     for (const prompt of promptPackage.soundscape_prompts ?? []) {
       promptIds.add(prompt.prompt_id);
       promptKinds.set(prompt.prompt_id, "audio");
+      validatePromptGrounding(prompt, "soundscape");
       if (prompt.output_asset_id) {
         requireRef(prompt.output_asset_id, assetIds, "generated output asset");
         if (assetsById.get(prompt.output_asset_id)?.kind !== "audio") {
@@ -510,6 +598,44 @@ function semanticValidation(pkg) {
   scan(pkg);
 
   return { definitions, errors };
+}
+
+function normalizeGroundingText(value) {
+  return typeof value === "string"
+    ? value
+        .normalize("NFKC")
+        .toLowerCase()
+        .replace(/[\p{P}\p{S}\s]/gu, "")
+    : "";
+}
+
+function promptGroundingEvidence(pkg, theme) {
+  const values = [
+    pkg.poem?.title,
+    pkg.poem?.author?.name,
+    pkg.poem?.author?.dynasty,
+    ...(pkg.text?.lines ?? []).flatMap((line) => [
+      line.zh_hans,
+      line.zh_hant
+    ]),
+    pkg.interpretation?.short_summary,
+    ...(pkg.interpretation?.line_notes ?? []).map((note) => note.text),
+    ...(pkg.interpretation?.annotations ?? []).map((note) => note.text),
+    ...(pkg.interpretation?.key_images ?? []),
+    pkg.interpretation?.why_it_matters_today,
+    pkg.scene?.author_context?.time,
+    pkg.scene?.author_context?.place,
+    pkg.scene?.author_context?.life_stage,
+    pkg.scene?.author_context?.event,
+    pkg.scene?.mood_interpretation,
+    theme.name,
+    theme.interpretation_note,
+    ...(theme.tags ?? []),
+    ...(theme.palette ?? [])
+  ];
+  return values
+    .map(normalizeGroundingText)
+    .filter((value) => value.length >= 2);
 }
 
 async function validateAssets(pkg, packageFile) {

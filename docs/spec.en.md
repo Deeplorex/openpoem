@@ -212,6 +212,8 @@ ROPP `0.2.0` adds `scene.themes[].prompt_package`. Its fixed `prompt_package_ver
 - Soundscape prompts for ambience layers, excluding speech and historical-pronunciation simulation.
 - Output asset references, generation policy, content credentials, and a human-review checklist.
 
+Every image and soundscape prompt must declare `source_segment_ids`, `source_line_ids`, at least two `content_anchors`, and a `grounding_note`. Each anchor must be supported by the poem text, line commentary, key imagery, or documented author context, and must appear in both the production prompt and its grounding explanation. Invalid references, unsupported anchors, underspecified briefs, and generic templates that only substitute a title, author, or theme fail validation.
+
 Prompt packages are production specifications, not publishable assets by themselves. They may be used offline to generate candidate background images and modern artistic soundscapes. Generated outputs must be declared in `assets`, retain provider/model/prompt/input/hash provenance in `ai_generation`, pass human review, and enter the ordinary rights and publication workflow. Runtime generation and automatic publication are prohibited.
 
 The reference template is [`templates/theme-prompt-package-v1/dingfengbo.json`](../templates/theme-prompt-package-v1/dingfengbo.json).
@@ -450,6 +452,7 @@ The first rich-text version accepts only plain text and restricted Markdown, not
 ### 13.3 v0.2 additions
 
 - Add Theme Prompt Package `1.0.0` to `scene.themes[]`.
+- Add semantic-segment, poem-line, content-anchor, and grounding evidence to every image and soundscape prompt across all 32 starter packages.
 - Upgrade all 32 starter packages—the initial 30 plus *Song of the Great Wind* and *Man Jiang Hong*—to `0.2.0`, with a complete prompt package embedded in each theme.
 - Allow offline AI generation of candidate background images and modern artistic soundscapes.
 - Require provenance, rights, content credentials where available, human review, and explicit asset references for generated outputs.
