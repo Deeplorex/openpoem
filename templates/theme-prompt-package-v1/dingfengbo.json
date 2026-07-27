@@ -1,0 +1,232 @@
+{
+  "prompt_package_id": "theme-prompt-dingfengbo-shahu-rain",
+  "prompt_package_version": "1.0.0",
+  "prompt_language": "zh-Hans",
+  "source_line_ids": [
+    "l02",
+    "l03",
+    "l04",
+    "l05",
+    "l06",
+    "l07",
+    "l08"
+  ],
+  "creative_direction": {
+    "concept": "以沙湖道中遇雨、徐行、酒醒、斜照与回望构成从骤雨到通透的连续体验。核心不是战胜风雨，而是在风雨、微冷和斜照之间保持从容。",
+    "historical_boundary": "只使用可由作品和可靠资料支持的北宋南方山野、竹杖、芒鞋与春雨线索。人物保持远景且不声称复原苏轼真实容貌、具体衣饰或历史现场。",
+    "visual_style": "当代水墨与克制矿物色结合，宣纸肌理，墨灰、宋瓷青和冷绿色为主，斜照仅提供少量暖色。画面安静、留白充足，可叠加程序化雨、雾、风和光照。",
+    "emotional_arc": "雨声突起但不惊惶，徐行时逐渐舒展；谁怕与任平生坚定而不高亢；料峭和微冷短暂收束；斜照带来温度；最终在回望中抵达也无风雨也无晴的平静。",
+    "negative_constraints": [
+      "不得表现为历史现场复原或诗意唯一解释",
+      "不得出现现代雨伞、现代建筑、塑料制品或清晰人物肖像",
+      "不得生成诗句、书法、印章、Logo、水印或界面文字",
+      "不得采用仙侠、影视海报、旅游宣传或夸张神圣光效",
+      "不得出现雷暴、战争、宫殿或与作品无关的宏大奇观"
+    ]
+  },
+  "semantic_segments": [
+    {
+      "segment_id": "rain-arrives",
+      "line_ids": [
+        "l02"
+      ],
+      "phrases": [
+        "莫听",
+        "穿林",
+        "打叶声"
+      ],
+      "meaning": "雨声穿林打叶，外部环境骤然变化，但主体不被惊扰。",
+      "emotion": "稳定、清醒",
+      "scene_cues": [
+        "春雨落在竹叶",
+        "湿润山路",
+        "远山薄雾"
+      ],
+      "intensity": 0.68
+    },
+    {
+      "segment_id": "walking-calmly",
+      "line_ids": [
+        "l02"
+      ],
+      "phrases": [
+        "何妨",
+        "吟啸",
+        "且徐行"
+      ],
+      "meaning": "在风雨中主动保持从容，以步行的节奏展开空间。",
+      "emotion": "舒展、从容",
+      "scene_cues": [
+        "远景行旅者缓步",
+        "竹梢随风",
+        "山路向远处延伸"
+      ],
+      "intensity": 0.52
+    },
+    {
+      "segment_id": "lightness-and-courage",
+      "line_ids": [
+        "l03",
+        "l04"
+      ],
+      "phrases": [
+        "竹杖",
+        "芒鞋",
+        "轻胜马",
+        "谁怕",
+        "一蓑烟雨",
+        "任平生"
+      ],
+      "meaning": "简朴行装转化为精神上的轻盈，反问与烟雨共同扩大主体的从容。",
+      "emotion": "坚定但不张扬",
+      "scene_cues": [
+        "竹杖与草鞋仅作远景暗示",
+        "人物缩小",
+        "烟雨空间扩大"
+      ],
+      "intensity": 0.76
+    },
+    {
+      "segment_id": "cold-awakening",
+      "line_ids": [
+        "l05"
+      ],
+      "phrases": [
+        "料峭春风",
+        "吹酒醒",
+        "微冷"
+      ],
+      "meaning": "春风带来身体上的清冷与意识上的清醒，情绪短暂收束。",
+      "emotion": "清冷、内敛",
+      "scene_cues": [
+        "雨势减弱",
+        "冷风穿林",
+        "雾气稍浓"
+      ],
+      "intensity": 0.42
+    },
+    {
+      "segment_id": "slanting-light",
+      "line_ids": [
+        "l06"
+      ],
+      "phrases": [
+        "山头",
+        "斜照",
+        "却相迎"
+      ],
+      "meaning": "云隙后的斜光不是戏剧性救赎，而是途中自然出现的一点温度。",
+      "emotion": "温暖、克制",
+      "scene_cues": [
+        "山头云隙",
+        "一道柔和斜光",
+        "湿叶弱反光"
+      ],
+      "intensity": 0.48
+    },
+    {
+      "segment_id": "looking-back",
+      "line_ids": [
+        "l07",
+        "l08"
+      ],
+      "phrases": [
+        "回首",
+        "向来",
+        "萧瑟处",
+        "归去",
+        "也无风雨",
+        "也无晴"
+      ],
+      "meaning": "回望已经走过的来路，风雨和晴光都不再构成最终判断。",
+      "emotion": "平静、通透、无执",
+      "scene_cues": [
+        "回望来路",
+        "远景展开",
+        "雨和斜光共同淡去"
+      ],
+      "intensity": 0.28
+    }
+  ],
+  "image_prompts": [
+    {
+      "prompt_id": "image-master-wide",
+      "purpose": "background-master",
+      "prompt": "为苏轼《定风波·莫听穿林打叶声》创作现代艺术化中国诗词意境背景。北宋南方山野春日，雨后的竹林山路，一位身份不确定的远景行旅者持竹杖缓步，人物很小且没有清晰面孔。竹叶残留雨水，远山被薄雾遮掩，云层裂开后有一道克制斜光照向来路。风格为当代水墨与克制矿物色，宣纸肌理，墨灰、宋瓷青、冷绿色为主，少量暖光。人物位于左下三分之一，中央和右侧留出安静区域，远近景分层，便于前端叠加雨、雾、风和光照。这是现代艺术化意境设计，不是历史现场复原。",
+      "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代雨伞、现代建筑、塑料制品、宫殿、战争、雷电、仙侠、影视海报、旅游宣传、夸张金光、清晰人脸或具体历史人物肖像。",
+      "aspect_ratio": "3:2",
+      "safe_area": {
+        "x": 0.42,
+        "y": 0.08,
+        "width": 0.5,
+        "height": 0.84
+      }
+    },
+    {
+      "prompt_id": "image-mobile",
+      "purpose": "background-mobile",
+      "prompt": "沿用定风波沙湖雨霁主题的水墨场景，改为竖向移动端构图。远景行旅者、湿润山路、竹林、薄雾和克制斜光都位于中央安全区域；上方与下方留出足够空间放置网页控件。保持墨灰、宋瓷青和冷绿色，不增加新人物或叙事元素。这是现代艺术化意境设计。",
+      "negative_prompt": "不要把宽图简单裁切，不要文字、书法、Logo、可见水印、现代物件、清晰人脸、仙侠效果或历史复原声明。",
+      "aspect_ratio": "4:5",
+      "safe_area": {
+        "x": 0.1,
+        "y": 0.08,
+        "width": 0.8,
+        "height": 0.84
+      }
+    },
+    {
+      "prompt_id": "image-reduced-motion",
+      "purpose": "reduced-motion",
+      "prompt": "生成定风波沙湖雨霁主题的静态低动态终帧：雨已经停止，竹叶和山路仍湿润，薄雾稳定，云隙斜光柔和，远景行旅者回望来路。构图清晰、对比度克制，不依赖动画也能表达从风雨走向平静的情绪。",
+      "negative_prompt": "不要运动模糊、雨丝、粒子轨迹、闪烁反光、文字、Logo、可见水印或清晰人物面孔。",
+      "aspect_ratio": "3:2",
+      "safe_area": {
+        "x": 0.42,
+        "y": 0.08,
+        "width": 0.5,
+        "height": 0.84
+      }
+    }
+  ],
+  "soundscape_prompts": [
+    {
+      "prompt_id": "sound-rain-on-bamboo",
+      "role": "rain",
+      "prompt": "生成可无缝循环的南方春雨环境声独立音轨：中等雨势落在竹叶和湿润土路上，近处叶片雨滴清晰，远处雨幕柔和。不要雷声、音乐、人声、动物叫声或室内混响，动态范围克制，适合作为诗词朗读下方的低音量环境层。",
+      "loopable": true,
+      "duration_seconds": 45
+    },
+    {
+      "prompt_id": "sound-wind-through-bamboo",
+      "role": "wind",
+      "prompt": "生成可无缝循环的竹林春风独立音轨：轻到中等风穿过竹叶，偶有竹梢摩擦，但没有暴风、断裂声、雨声、音乐或人声。声音自然、稀疏，不遮盖普通话朗读。",
+      "loopable": true,
+      "duration_seconds": 45
+    },
+    {
+      "prompt_id": "sound-after-rain-birds",
+      "role": "birds",
+      "prompt": "生成可无缝循环的雨后山野疏鸟独立音轨：雨停后的远处少量本地林鸟鸣叫，间隔宽松，带极轻的湿润林地底噪。不要热带鸟群、旋律化编排、音乐、水声、人声或夸张立体声移动。",
+      "loopable": true,
+      "duration_seconds": 45
+    }
+  ],
+  "generation_policy": {
+    "mode": "offline-candidate-only",
+    "human_review_required": true,
+    "runtime_generation_allowed": false,
+    "automatic_publication_allowed": false,
+    "preserve_provenance": true,
+    "output_label": "AI 辅助生成的现代艺术化意境设计"
+  },
+  "review_checklist": [
+    "核对每个语义分段与所引用诗句一致",
+    "确认画面没有被表述为历史现场或诗意唯一解释",
+    "检查生成资产不存在文字错误、可见供应商水印和不适当现代物件",
+    "保留供应商来源凭据、请求摘要、输出摘要和人工修改记录",
+    "确认图片与环境声许可允许展示、格式转换、缓存和公开分发",
+    "验证桌面、移动、低动态和纯文本降级均可使用",
+    "由非生成提交人完成人工视觉或听觉审核后再进入发布流程"
+  ]
+}

@@ -22,6 +22,7 @@
 
 - [ ] No generative AI was used.
 - [ ] Generative AI was used and is declared in the package and below.
+- [ ] If AI-generated background images or soundscapes are included, I submitted the Theme Prompt Package, `ai_generation` provenance, and human-review record.
 
 Details:
 

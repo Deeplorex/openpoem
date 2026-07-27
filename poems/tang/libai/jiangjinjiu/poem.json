@@ -1,0 +1,722 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "tang-libai-jiangjinjiu",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "将进酒 MVP 批次 C 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "tang-libai-jiangjinjiu",
+    "title": "将进酒",
+    "author": {
+      "name": "李白",
+      "dynasty": "盛唐",
+      "author_id": "tang-libai"
+    },
+    "genre": "乐府歌行",
+    "language": "zh",
+    "tags": [
+      "wine",
+      "heroic",
+      "life",
+      "long-poem"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《将进酒》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用公开通行文本；底本版本、卷次和异文仍待正式内容编辑复核。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库通行文本，按语义段落拆为十二行；长篇朗读需逐行复核。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "君不見黃河之水天上來，奔流到海不復回。",
+        "zh_hans": "君不见黄河之水天上来，奔流到海不复回。",
+        "zh_hant": "君不見黃河之水天上來，奔流到海不復回。"
+      },
+      {
+        "line_id": "l02",
+        "base": "君不見高堂明鏡悲白髮，朝如青絲暮成雪。",
+        "zh_hans": "君不见高堂明镜悲白发，朝如青丝暮成雪。",
+        "zh_hant": "君不見高堂明鏡悲白髮，朝如青絲暮成雪。"
+      },
+      {
+        "line_id": "l03",
+        "base": "人生得意須盡歡，莫使金樽空對月。",
+        "zh_hans": "人生得意须尽欢，莫使金樽空对月。",
+        "zh_hant": "人生得意須盡歡，莫使金樽空對月。"
+      },
+      {
+        "line_id": "l04",
+        "base": "天生我材必有用，千金散盡還復來。",
+        "zh_hans": "天生我材必有用，千金散尽还复来。",
+        "zh_hant": "天生我材必有用，千金散盡還復來。"
+      },
+      {
+        "line_id": "l05",
+        "base": "烹羊宰牛且為樂，會須一飲三百杯。",
+        "zh_hans": "烹羊宰牛且为乐，会须一饮三百杯。",
+        "zh_hant": "烹羊宰牛且為樂，會須一飲三百杯。"
+      },
+      {
+        "line_id": "l06",
+        "base": "岑夫子，丹丘生，將進酒，杯莫停。",
+        "zh_hans": "岑夫子，丹丘生，将进酒，杯莫停。",
+        "zh_hant": "岑夫子，丹丘生，將進酒，杯莫停。"
+      },
+      {
+        "line_id": "l07",
+        "base": "與君歌一曲，請君為我傾耳聽。",
+        "zh_hans": "与君歌一曲，请君为我倾耳听。",
+        "zh_hant": "與君歌一曲，請君為我傾耳聽。"
+      },
+      {
+        "line_id": "l08",
+        "base": "鐘鼓饌玉不足貴，但願長醉不復醒。",
+        "zh_hans": "钟鼓馔玉不足贵，但愿长醉不复醒。",
+        "zh_hant": "鐘鼓饌玉不足貴，但願長醉不復醒。"
+      },
+      {
+        "line_id": "l09",
+        "base": "古來聖賢皆寂寞，惟有飲者留其名。",
+        "zh_hans": "古来圣贤皆寂寞，惟有饮者留其名。",
+        "zh_hant": "古來聖賢皆寂寞，惟有飲者留其名。"
+      },
+      {
+        "line_id": "l10",
+        "base": "陳王昔時宴平樂，斗酒十千恣歡謔。",
+        "zh_hans": "陈王昔时宴平乐，斗酒十千恣欢谑。",
+        "zh_hant": "陳王昔時宴平樂，斗酒十千恣歡謔。"
+      },
+      {
+        "line_id": "l11",
+        "base": "主人何為言少錢，徑須沽取對君酌。",
+        "zh_hans": "主人何为言少钱，径须沽取对君酌。",
+        "zh_hant": "主人何為言少錢，徑須沽取對君酌。"
+      },
+      {
+        "line_id": "l12",
+        "base": "五花馬，千金裘，呼兒將出換美酒，與爾同銷萬古愁。",
+        "zh_hans": "五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。",
+        "zh_hant": "五花馬，千金裘，呼兒將出換美酒，與爾同銷萬古愁。"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "盛唐",
+      "place": "宴饮想象空间",
+      "life_stage": "李白乐府歌行创作语境",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "moon-night"
+    ],
+    "geography_space_tags": [
+      "yellow-river",
+      "banquet",
+      "wine-cup"
+    ],
+    "era_atmosphere_tags": [
+      "high-tang"
+    ],
+    "mindset_spirit_tags": [
+      "exuberance",
+      "sorrow",
+      "defiance"
+    ],
+    "mood_interpretation": "黄河、白发、金樽和万古愁交替推进，豪放背后有时间流逝和生命不平。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-yellow-river-wine-song",
+        "name": "黄河酒歌",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "river",
+          "wine",
+          "banquet"
+        ],
+        "palette": [
+          "river-yellow",
+          "wine-red",
+          "night-black"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式减少酒宴闪烁和黄河动势，长篇字幕保持稳定。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "prompt-yellow-river-wine-song",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l01",
+            "l02",
+            "l03",
+            "l04",
+            "l05",
+            "l06",
+            "l07",
+            "l08",
+            "l09",
+            "l10",
+            "l11",
+            "l12"
+          ],
+          "creative_direction": {
+            "concept": "围绕《将进酒》的“黄河酒歌”主题展开，以黄河天来、金樽对月、万古愁为视觉锚点。黄河、白发、金樽和万古愁交替推进，豪放背后有时间流逝和生命不平。",
+            "historical_boundary": "只采用诗文、已列来源和作者处境中可支持的线索：盛唐；宴饮想象空间；李白乐府歌行创作语境。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节；画面不得声称复原真实历史现场或提供唯一解释。",
+            "visual_style": "采用当代水墨、纸本颗粒与克制的空间分层，主色依据 river-yellow、wine-red、night-black。保留足够留白供正文和播放器叠加，动态元素必须可拆分并有静态降级。",
+            "emotional_arc": "《将进酒》以奔放语势写生命短暂、才气自信与借酒销愁，是真人演绎对比和长篇 TTS 的高难样本。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得生成作者真实肖像、虚构文物、史料或学术证据",
+              "不得出现现代物件、错误文字、书法、印章、Logo 或可见水印",
+              "不得采用影视海报、仙侠、游戏战斗或旅游宣传构图",
+              "不得让装饰遮挡诗文、播放器或无障碍控件"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "segment-l01-l02",
+              "line_ids": [
+                "l01",
+                "l02"
+              ],
+              "phrases": [
+                "君不见黄河之水天上来，奔流到海不复回。",
+                "君不见高堂明镜悲白发，朝如青丝暮成雪。"
+              ],
+              "meaning": "黄河从天而来，一去不回，开篇即有巨大时间感；白发朝暮变化，生命短促被具体化",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "黄河天来",
+                "诗句画面：君不见黄河之水天上来，奔流到海不复回。",
+                "诗句画面：君不见高堂明镜悲白发，朝如青丝暮成雪。"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "segment-l03-l04",
+              "line_ids": [
+                "l03",
+                "l04"
+              ],
+              "phrases": [
+                "人生得意须尽欢，莫使金樽空对月。",
+                "天生我材必有用，千金散尽还复来。"
+              ],
+              "meaning": "得意时应尽欢，不让酒杯空对明月；才必有用与千金复来，写自信和豪气",
+              "emotion": "昂扬、开阔",
+              "scene_cues": [
+                "金樽对月",
+                "诗句画面：人生得意须尽欢，莫使金樽空对月。",
+                "诗句画面：天生我材必有用，千金散尽还复来。"
+              ],
+              "intensity": 0.34
+            },
+            {
+              "segment_id": "segment-l05-l06",
+              "line_ids": [
+                "l05",
+                "l06"
+              ],
+              "phrases": [
+                "烹羊宰牛且为乐，会须一饮三百杯。",
+                "岑夫子，丹丘生，将进酒，杯莫停。"
+              ],
+              "meaning": "宴饮场景铺开，夸张出痛快；直呼友人劝酒，节奏变得急促",
+              "emotion": "展开、转折",
+              "scene_cues": [
+                "万古愁",
+                "诗句画面：烹羊宰牛且为乐，会须一饮三百杯。",
+                "诗句画面：岑夫子，丹丘生，将进酒，杯莫停。"
+              ],
+              "intensity": 0.59
+            },
+            {
+              "segment_id": "segment-l07-l08",
+              "line_ids": [
+                "l07",
+                "l08"
+              ],
+              "phrases": [
+                "与君歌一曲，请君为我倾耳听。",
+                "钟鼓馔玉不足贵，但愿长醉不复醒。"
+              ],
+              "meaning": "请友人倾听，进入自我歌唱；富贵不足贵，只愿长醉不醒",
+              "emotion": "展开、转折",
+              "scene_cues": [
+                "黄河天来",
+                "诗句画面：与君歌一曲，请君为我倾耳听。",
+                "诗句画面：钟鼓馔玉不足贵，但愿长醉不复醒。"
+              ],
+              "intensity": 0.59
+            },
+            {
+              "segment_id": "segment-l09-l10",
+              "line_ids": [
+                "l09",
+                "l10"
+              ],
+              "phrases": [
+                "古来圣贤皆寂寞，惟有饮者留其名。",
+                "陈王昔时宴平乐，斗酒十千恣欢谑。"
+              ],
+              "meaning": "圣贤寂寞，饮者留名，是反常规的价值判断；借陈王曹植典故强化宴饮与才情",
+              "emotion": "展开、转折",
+              "scene_cues": [
+                "金樽对月",
+                "诗句画面：古来圣贤皆寂寞，惟有饮者留其名。",
+                "诗句画面：陈王昔时宴平乐，斗酒十千恣欢谑。"
+              ],
+              "intensity": 0.53
+            },
+            {
+              "segment_id": "segment-l11-l12",
+              "line_ids": [
+                "l11",
+                "l12"
+              ],
+              "phrases": [
+                "主人何为言少钱，径须沽取对君酌。",
+                "五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。"
+              ],
+              "meaning": "主人不必说钱少，只管买酒共饮；名马皮裘都可换酒，用来同销万古之愁",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "万古愁",
+                "诗句画面：主人何为言少钱，径须沽取对君酌。",
+                "诗句画面：五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。"
+              ],
+              "intensity": 0.68
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为盛唐李白《将进酒》创作“黄河酒歌”现代艺术化诗词背景。核心意象为黄河天来、金樽对月、万古愁；环境线索参考盛唐；宴饮想象空间；李白乐府歌行创作语境。采用当代水墨、克制矿物色与纸本肌理，色彩依据 river-yellow、wine-red、night-black，建立清晰前中远景。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节。主体视觉放在左下或边缘，中央至右侧保持安静留白，便于叠加诗文，并允许前端分别控制风、雨、水、雾、光等效果。这是编辑性的现代意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用《将进酒》“黄河酒歌”主题和黄河天来、金樽对月、万古愁，重新设计竖向移动端构图。关键意象集中在中下部并保持层次，上下方为标题、诗文和播放器保留连续安全区域；保持 river-yellow、wine-red、night-black 与当代水墨纸本风格，不增加原诗没有的新人物或新事件。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图机械裁切；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成《将进酒》“黄河酒歌”主题的静态低动态终帧，以黄河天来、金樽对月、万古愁表达完整诗意。画面边缘清晰、对比克制，不依赖粒子、雨线、闪烁、水波或镜头移动也能成立，并为正文保留稳定留白。",
+              "negative_prompt": "不要运动模糊、粒子轨迹、闪烁高光或必须依赖动画才能理解的元素；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-water",
+              "role": "water",
+              "prompt": "为《将进酒》“黄河酒歌”主题制作现代艺术化环境声候选。生成可无缝循环的自然流水独立层，水面与岸边细流层次清楚，不加入现代船机、音乐、人声或夸张洪水声。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-fire",
+              "role": "fire",
+              "prompt": "为《将进酒》“黄河酒歌”主题制作现代艺术化环境声候选。生成可无缝循环的克制灯火与炭火细响层，近而不突兀，不加入宴饮人声、器乐、爆裂或战场效果。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-room",
+              "role": "room-tone",
+              "prompt": "为《将进酒》“黄河酒歌”主题制作现代艺术化环境声候选。生成可无缝循环的安静室内底噪层，保留轻微空气与木质空间感，不加入对白、脚步、器乐或现代设备声。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段、关键意象和提示词均可追溯到所引用诗句或已列来源",
+            "确认画面与环境声没有被表述为历史现场、作者真实形象或诗意唯一解释",
+            "检查图片不存在错误文字、可见水印、现代物件、畸变人物和文化误置",
+            "检查环境声不含朗读、对白、版权不明旋律、现代机械声或伪造历史音景",
+            "保留供应商、模型、请求摘要、输出摘要、内容凭据和人工修改记录",
+            "确认桌面、移动、低动态、纯文本和关闭环境声时均可完整使用",
+            "由非生成提交人完成视觉、听觉、权利、安全和无障碍审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "《将进酒》以奔放语势写生命短暂、才气自信与借酒销愁，是真人演绎对比和长篇 TTS 的高难样本。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "黄河从天而来，一去不回，开篇即有巨大时间感。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "白发朝暮变化，生命短促被具体化。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "得意时应尽欢，不让酒杯空对明月。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "才必有用与千金复来，写自信和豪气。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l05",
+        "text": "宴饮场景铺开，夸张出痛快。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l06",
+        "text": "直呼友人劝酒，节奏变得急促。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l07",
+        "text": "请友人倾听，进入自我歌唱。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l08",
+        "text": "富贵不足贵，只愿长醉不醒。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l09",
+        "text": "圣贤寂寞，饮者留名，是反常规的价值判断。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l10",
+        "text": "借陈王曹植典故强化宴饮与才情。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l11",
+        "text": "主人不必说钱少，只管买酒共饮。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l12",
+        "text": "名马皮裘都可换酒，用来同销万古之愁。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "将进酒：乐府旧题，意为请饮酒。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "岑夫子、丹丘生：诗中呼唤的友人。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "钟鼓馔玉：富贵生活。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "陈王：曹植。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "黄河天来",
+      "金樽对月",
+      "万古愁"
+    ],
+    "cultural_concepts": [
+      "乐府旧题",
+      "豪放",
+      "饮酒诗"
+    ],
+    "why_it_matters_today": "它把狂放和深愁放在同一杯酒中，适合让用户比较基础朗读与真人演绎的差异。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "Do you not see the Yellow River's waters come from the sky, rushing to the sea and never returning?"
+          },
+          {
+            "line_id": "l02",
+            "text": "Do you not see in the high hall's bright mirror grief over white hair, black silk in the morning and snow by evening?"
+          },
+          {
+            "line_id": "l03",
+            "text": "When life is fulfilled, one must enjoy it fully; do not let the golden cup face the moon empty."
+          },
+          {
+            "line_id": "l04",
+            "text": "Heaven gave me talents that must have use; a thousand pieces of gold spent away will come again."
+          },
+          {
+            "line_id": "l05",
+            "text": "Cook sheep and slaughter cattle, and take delight; one should drink three hundred cups at once."
+          },
+          {
+            "line_id": "l06",
+            "text": "Master Cen, Danqiu, bring in the wine; do not stop the cups."
+          },
+          {
+            "line_id": "l07",
+            "text": "I will sing you a song; please incline your ears and listen."
+          },
+          {
+            "line_id": "l08",
+            "text": "Bells, drums, delicacies and jade are not worth valuing; I only wish to stay long drunk and not wake again."
+          },
+          {
+            "line_id": "l09",
+            "text": "Since ancient times sages and worthies have all been lonely; only drinkers have left their names."
+          },
+          {
+            "line_id": "l10",
+            "text": "Long ago Prince Chen feasted at Pingle, buying wine by the ten-thousand and reveling freely."
+          },
+          {
+            "line_id": "l11",
+            "text": "Host, why say there is little money? Go straight and buy wine to drink with you."
+          },
+          {
+            "line_id": "l12",
+            "text": "Dappled horses, thousand-gold furs, call the boy to take them out and exchange them for fine wine, and with you dissolve the sorrow of ten thousand ages."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "tang-libai-jiangjinjiu",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句和底本归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "tang-libai-jiangjinjiu",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁和异文后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "translation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "李白《将进酒》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA MVP batch C content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《将进酒》，作者李白。",
+        "url": "https://zh.wikisource.org/wiki/將進酒",
+        "accessed_at": "2026-07-26",
+        "note": "公开文本来源；正式发布前仍须人工核对具体版本和标点。"
+      }
+    ],
+    "created_at": "2026-07-26T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建 MVP 批次 C 候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《将进酒》现代普通话 AI 基础朗读，作者李白。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：豪放、明亮、有醉意的放开但不含混；悲愁段要有底色，不能只喊。\n节奏与停顿：长句分层推进；呼友人处节奏加快；“但愿长醉”后稍慢；末行拉长收束。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：“将进酒”题名按 qiang1 jin4 jiu3 需平台确认；“馔玉”“恣欢谑”“沽取”读准。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.9,
+        "pitch": 0,
+        "emotion": "heroic",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

@@ -30,6 +30,11 @@ openpoem/
   schema/
     v0.1/
       poem-package.schema.json
+    v0.2/
+      poem-package.schema.json
+  templates/
+    theme-prompt-package-v1/
+      dingfengbo.json
   poems/
     tang/
       dufu/
@@ -66,11 +71,16 @@ node tools/validate.mjs poems/tang/dufu/denggao/poem.json
 
 ## 當前規範
 
-- ROPP Schema：`0.1.0`
+- 目前 ROPP Schema：`0.2.0`，驗證器繼續相容 `0.1.0`
+- Theme Prompt Package：`1.0.0`
+- 首批 30 首及補充的《大風歌》《滿江紅》共 32 個詩詞包均已升級到 ROPP `0.2.0`，每首內嵌詩句級提示詞包、三種畫面規格和環境聲分層提示
 - 規範：[简体中文](docs/spec.md) · [繁體中文](docs/spec.zh-Hant.md) · [English](docs/spec.en.md)
-- Schema：[schema/v0.1/poem-package.schema.json](schema/v0.1/poem-package.schema.json)
+- Schema：[schema/v0.2/poem-package.schema.json](schema/v0.2/poem-package.schema.json)
+- 提示詞樣板：[templates/theme-prompt-package-v1/dingfengbo.json](templates/theme-prompt-package-v1/dingfengbo.json)
 
 `0.x` 為試行階段。破壞性修改會提供遷移說明，不會靜默改變既有欄位含義。
+
+ROPP `0.2.0` 允許使用 AI 離線生成背景圖和現代藝術化環境聲候選。生成結果必須保留提示詞、模型、雜湊和內容憑據，經過權利、安全及人工審核後才能由平台發佈；執行階段生成和自動發佈仍被禁止。
 
 ## 許可
 

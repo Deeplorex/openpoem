@@ -1,0 +1,680 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "song-yuefei-manjianghong-nufa-chongguan",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "满江红·怒发冲冠 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "song-yuefei-manjianghong-nufa-chongguan",
+    "title": "满江红·怒发冲冠",
+    "author": {
+      "name": "岳飞",
+      "dynasty": "南宋",
+      "author_id": "song-yuefei"
+    },
+    "genre": "词",
+    "language": "zh",
+    "tags": [
+      "patriotic",
+      "war",
+      "song-ci",
+      "disputed-authorship"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《满江红·怒发冲冠》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用维基文库通行文本；作者归属存在争议，正式发布前须由编辑明确展示口径。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库通行文本并转为常见展示用字“潇潇”“抬”“等闲”“贺兰山缺”；页面所列“潚潚/擡/闲/阙”等异文记录在 variants。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "怒髮衝冠，憑欄處、瀟瀟雨歇。",
+        "zh_hans": "怒发冲冠，凭栏处、潇潇雨歇。",
+        "zh_hant": "怒髮衝冠，憑欄處、瀟瀟雨歇。"
+      },
+      {
+        "line_id": "l02",
+        "base": "抬望眼、仰天長嘯，壯懷激烈。",
+        "zh_hans": "抬望眼、仰天长啸，壮怀激烈。",
+        "zh_hant": "抬望眼、仰天長嘯，壯懷激烈。"
+      },
+      {
+        "line_id": "l03",
+        "base": "三十功名塵與土，八千里路雲和月。",
+        "zh_hans": "三十功名尘与土，八千里路云和月。",
+        "zh_hant": "三十功名塵與土，八千里路雲和月。"
+      },
+      {
+        "line_id": "l04",
+        "base": "莫等閒、白了少年頭，空悲切。",
+        "zh_hans": "莫等闲、白了少年头，空悲切。",
+        "zh_hant": "莫等閒、白了少年頭，空悲切。"
+      },
+      {
+        "line_id": "l05",
+        "base": "靖康恥，猶未雪；臣子恨，何時滅？",
+        "zh_hans": "靖康耻，犹未雪；臣子恨，何时灭？",
+        "zh_hant": "靖康恥，猶未雪；臣子恨，何時滅？"
+      },
+      {
+        "line_id": "l06",
+        "base": "駕長車，踏破賀蘭山缺。",
+        "zh_hans": "驾长车，踏破贺兰山缺。",
+        "zh_hant": "駕長車，踏破賀蘭山缺。"
+      },
+      {
+        "line_id": "l07",
+        "base": "壯志飢餐胡虜肉，笑談渴飲匈奴血。",
+        "zh_hans": "壮志饥餐胡虏肉，笑谈渴饮匈奴血。",
+        "zh_hant": "壯志飢餐胡虜肉，笑談渴飲匈奴血。"
+      },
+      {
+        "line_id": "l08",
+        "base": "待從頭、收拾舊山河，朝天闕。",
+        "zh_hans": "待从头、收拾旧山河，朝天阙。",
+        "zh_hant": "待從頭、收拾舊山河，朝天闕。"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": [
+      {
+        "variant_id": "var-l01-xiaoxiao",
+        "line_id": "l01",
+        "lemma": "瀟瀟",
+        "reading": "潚潚",
+        "variant_type": "orthographic",
+        "witness_ids": [
+          "witness-wikisource"
+        ],
+        "editorial_note": "维基文库页面列“潚潚”并注一作“潇潇”；本候选采用常见展示写法“潇潇”。"
+      },
+      {
+        "variant_id": "var-l02-tai",
+        "line_id": "l02",
+        "lemma": "抬",
+        "reading": "擡",
+        "variant_type": "orthographic",
+        "witness_ids": [
+          "witness-wikisource"
+        ],
+        "editorial_note": "维基文库页面列抬/擡异体提示。"
+      },
+      {
+        "variant_id": "var-l04-dengxian",
+        "line_id": "l04",
+        "lemma": "等閒",
+        "reading": "等閑",
+        "variant_type": "orthographic",
+        "witness_ids": [
+          "witness-wikisource"
+        ],
+        "editorial_note": "维基文库页面列“等闲/等閑”异体提示。"
+      },
+      {
+        "variant_id": "var-l06-helanshan",
+        "line_id": "l06",
+        "lemma": "缺",
+        "reading": "闕",
+        "variant_type": "substantive",
+        "witness_ids": [
+          "witness-wikisource"
+        ],
+        "editorial_note": "维基文库页面列“贺兰山缺”一作“阙”。"
+      }
+    ]
+  },
+  "scene": {
+    "author_context": {
+      "time": "传统南宋抗金语境，作者归属未定",
+      "place": "凭栏望远与收复山河的想象空间",
+      "life_stage": "传统题岳飞的抗金壮怀表达",
+      "event": "靖康之耻与收复旧山河愿望",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "rain",
+      "clearing"
+    ],
+    "geography_space_tags": [
+      "railing",
+      "frontier",
+      "lost-rivers-mountains"
+    ],
+    "era_atmosphere_tags": [
+      "southern-song",
+      "authorship-disputed"
+    ],
+    "mindset_spirit_tags": [
+      "fury",
+      "loyalty",
+      "resolve"
+    ],
+    "mood_interpretation": "词中由雨歇凭栏写愤激壮怀，再以靖康耻和旧山河收束为收复愿望；作者归属须在研校中保持争议标注。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-loyal-fury-rain-clearing",
+        "name": "凭栏壮怀",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "rain",
+          "war",
+          "loyalty"
+        ],
+        "palette": [
+          "storm-gray",
+          "banner-red",
+          "iron-black"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式关闭快速雨线和战场剪影，仅保留凭栏、旗色和文字高亮。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "prompt-loyal-fury-rain-clearing",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l01",
+            "l02",
+            "l03",
+            "l04",
+            "l05",
+            "l06",
+            "l07",
+            "l08"
+          ],
+          "creative_direction": {
+            "concept": "围绕《满江红·怒发冲冠》的“凭栏壮怀”主题展开，以怒发凭栏、靖康未雪、旧山河为视觉锚点。词中由雨歇凭栏写愤激壮怀，再以靖康耻和旧山河收束为收复愿望；作者归属须在研校中保持争议标注。",
+            "historical_boundary": "只采用诗文、已列来源和作者处境中可支持的线索：传统南宋抗金语境，作者归属未定；凭栏望远与收复山河的想象空间；传统题岳飞的抗金壮怀表达；靖康之耻与收复旧山河愿望。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节；画面不得声称复原真实历史现场或提供唯一解释。",
+            "visual_style": "采用当代水墨、纸本颗粒与克制的空间分层，主色依据 storm-gray、banner-red、iron-black。保留足够留白供正文和播放器叠加，动态元素必须可拆分并有静态降级。",
+            "emotional_arc": "这首词以强烈语气写忠愤、耻恨和收复山河的愿望，但作者归属存在争议，应作为传统题岳飞的候选文本处理。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得生成作者真实肖像、虚构文物、史料或学术证据",
+              "不得出现现代物件、错误文字、书法、印章、Logo 或可见水印",
+              "不得采用影视海报、仙侠、游戏战斗或旅游宣传构图",
+              "不得让装饰遮挡诗文、播放器或无障碍控件"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "segment-l01-l02",
+              "line_ids": [
+                "l01",
+                "l02"
+              ],
+              "phrases": [
+                "怒发冲冠，凭栏处、潇潇雨歇。",
+                "抬望眼、仰天长啸，壮怀激烈。"
+              ],
+              "meaning": "怒发冲冠和雨歇凭栏，把愤激与等待行动的瞬间并置；抬眼长啸，壮怀激烈，情绪直接上扬",
+              "emotion": "昂扬、开阔",
+              "scene_cues": [
+                "怒发凭栏",
+                "诗句画面：怒发冲冠，凭栏处、潇潇雨歇。",
+                "诗句画面：抬望眼、仰天长啸，壮怀激烈。"
+              ],
+              "intensity": 0.82
+            },
+            {
+              "segment_id": "segment-l03-l04",
+              "line_ids": [
+                "l03",
+                "l04"
+              ],
+              "phrases": [
+                "三十功名尘与土，八千里路云和月。",
+                "莫等闲、白了少年头，空悲切。"
+              ],
+              "meaning": "功名如尘土，长路伴云月，形成轻功名、重行程的表达；劝人不要虚度年少，以免到白头只剩悲切",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "靖康未雪",
+                "诗句画面：三十功名尘与土，八千里路云和月。",
+                "诗句画面：莫等闲、白了少年头，空悲切。"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "segment-l05-l06",
+              "line_ids": [
+                "l05",
+                "l06"
+              ],
+              "phrases": [
+                "靖康耻，犹未雪；臣子恨，何时灭？",
+                "驾长车，踏破贺兰山缺。"
+              ],
+              "meaning": "靖康之耻未雪，臣子之恨仍未消除；驾长车踏破贺兰山缺，表达收复和进击想象",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "旧山河",
+                "诗句画面：靖康耻，犹未雪；臣子恨，何时灭？",
+                "诗句画面：驾长车，踏破贺兰山缺。"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "segment-l07-l08",
+              "line_ids": [
+                "l07",
+                "l08"
+              ],
+              "phrases": [
+                "壮志饥餐胡虏肉，笑谈渴饮匈奴血。",
+                "待从头、收拾旧山河，朝天阙。"
+              ],
+              "meaning": "饥餐胡虏肉、渴饮匈奴血是极端化的战斗修辞，展示仇敌之恨；最终愿重新收拾旧山河，归向朝廷",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "怒发凭栏",
+                "诗句画面：壮志饥餐胡虏肉，笑谈渴饮匈奴血。",
+                "诗句画面：待从头、收拾旧山河，朝天阙。"
+              ],
+              "intensity": 0.82
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为南宋岳飞《满江红·怒发冲冠》创作“凭栏壮怀”现代艺术化诗词背景。核心意象为怒发凭栏、靖康未雪、旧山河；环境线索参考传统南宋抗金语境，作者归属未定；凭栏望远与收复山河的想象空间；传统题岳飞的抗金壮怀表达；靖康之耻与收复旧山河愿望。采用当代水墨、克制矿物色与纸本肌理，色彩依据 storm-gray、banner-red、iron-black，建立清晰前中远景。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节。主体视觉放在左下或边缘，中央至右侧保持安静留白，便于叠加诗文，并允许前端分别控制风、雨、水、雾、光等效果。这是编辑性的现代意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用《满江红·怒发冲冠》“凭栏壮怀”主题和怒发凭栏、靖康未雪、旧山河，重新设计竖向移动端构图。关键意象集中在中下部并保持层次，上下方为标题、诗文和播放器保留连续安全区域；保持 storm-gray、banner-red、iron-black 与当代水墨纸本风格，不增加原诗没有的新人物或新事件。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图机械裁切；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成《满江红·怒发冲冠》“凭栏壮怀”主题的静态低动态终帧，以怒发凭栏、靖康未雪、旧山河表达完整诗意。画面边缘清晰、对比克制，不依赖粒子、雨线、闪烁、水波或镜头移动也能成立，并为正文保留稳定留白。",
+              "negative_prompt": "不要运动模糊、粒子轨迹、闪烁高光或必须依赖动画才能理解的元素；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-rain",
+              "role": "rain",
+              "prompt": "为《满江红·怒发冲冠》“凭栏壮怀”主题制作现代艺术化环境声候选。生成可无缝循环的自然雨声独立层，近处落点与远处雨幕有层次，动态克制，不加入雷暴、音乐、人声或室内影视混响。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-wind",
+              "role": "wind",
+              "prompt": "为《满江红·怒发冲冠》“凭栏壮怀”主题制作现代艺术化环境声候选。生成可无缝循环的自然风声独立层，强弱变化缓慢、空间开阔，不加入人声、音乐、现代机械或灾难化风暴效果。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-horn",
+              "role": "other",
+              "prompt": "为《满江红·怒发冲冠》“凭栏壮怀”主题制作现代艺术化环境声候选。生成可无缝循环的极远单音号角氛围层，只保留稀疏方向感，不形成旋律，不加入喊杀、人声、兵器碰撞或影视战场音效。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段、关键意象和提示词均可追溯到所引用诗句或已列来源",
+            "确认画面与环境声没有被表述为历史现场、作者真实形象或诗意唯一解释",
+            "检查图片不存在错误文字、可见水印、现代物件、畸变人物和文化误置",
+            "检查环境声不含朗读、对白、版权不明旋律、现代机械声或伪造历史音景",
+            "保留供应商、模型、请求摘要、输出摘要、内容凭据和人工修改记录",
+            "确认桌面、移动、低动态、纯文本和关闭环境声时均可完整使用",
+            "由非生成提交人完成视觉、听觉、权利、安全和无障碍审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "这首词以强烈语气写忠愤、耻恨和收复山河的愿望，但作者归属存在争议，应作为传统题岳飞的候选文本处理。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "怒发冲冠和雨歇凭栏，把愤激与等待行动的瞬间并置。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "抬眼长啸，壮怀激烈，情绪直接上扬。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "功名如尘土，长路伴云月，形成轻功名、重行程的表达。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "劝人不要虚度年少，以免到白头只剩悲切。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l05",
+        "text": "靖康之耻未雪，臣子之恨仍未消除。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l06",
+        "text": "驾长车踏破贺兰山缺，表达收复和进击想象。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l07",
+        "text": "饥餐胡虏肉、渴饮匈奴血是极端化的战斗修辞，展示仇敌之恨。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l08",
+        "text": "最终愿重新收拾旧山河，归向朝廷。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "靖康耻：指靖康之变及北宋覆亡之耻。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "贺兰山：词中边塞地名，具体指实与否牵涉作者归属争议。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "天阙：宫阙、朝廷。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "怒发凭栏",
+      "靖康未雪",
+      "旧山河"
+    ],
+    "cultural_concepts": [
+      "作者归属争议",
+      "豪放词",
+      "忠愤书写"
+    ],
+    "why_it_matters_today": "它的公共记忆很强，但更适合用研校模式展示文本如何在传播、信念和考据之间形成张力。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "My hair bristles in anger against my cap; by the railing, the driving rain has ceased."
+          },
+          {
+            "line_id": "l02",
+            "text": "I lift my eyes and howl toward the sky, my heroic heart fiercely stirred."
+          },
+          {
+            "line_id": "l03",
+            "text": "Thirty years of rank and fame are dust and earth; eight thousand miles of road are cloud and moon."
+          },
+          {
+            "line_id": "l04",
+            "text": "Do not be idle and let a young head turn white, only to grieve in vain."
+          },
+          {
+            "line_id": "l05",
+            "text": "The shame of Jingkang is not yet washed away; a subject's hatred, when will it end?"
+          },
+          {
+            "line_id": "l06",
+            "text": "I would drive a long chariot and break through the gaps of Helan Mountain."
+          },
+          {
+            "line_id": "l07",
+            "text": "With fierce resolve I would eat enemy flesh when hungry, and laughing, drink enemy blood when thirsty."
+          },
+          {
+            "line_id": "l08",
+            "text": "When we begin again and recover the old rivers and mountains, we shall face the imperial court."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "song-yuefei-manjianghong-nufa-chongguan",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句、底本归属和作者归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [
+      {
+        "dispute_id": "dispute-authorship-yuefei",
+        "asset_type": "text",
+        "asset_id": "song-yuefei-manjianghong-nufa-chongguan",
+        "summary": "《满江红·怒发冲冠》是否为岳飞所作未有定论，存在明人假托等观点。",
+        "positions": [
+          "传统题岳飞，长期作为岳飞爱国词代表传播。",
+          "有学者认为宋元文献未见、地名和版本流传等问题提示其可能为后出或明人假托。"
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "dispute_id": "dispute-helanshan-reading",
+        "asset_type": "text-variant",
+        "asset_id": "var-l06-helanshan",
+        "summary": "“贺兰山缺/阙”既有字词异文，也牵涉作者归属讨论中的地理解释。",
+        "positions": [
+          "可按通行文本作为壮志收复山河的泛化边塞意象理解。",
+          "也可作为作者归属争议中的地名疑点，需在研校模式保留说明。"
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "song-yuefei-manjianghong-nufa-chongguan",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁、异文和作者归属后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "translation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "岳飞《满江红·怒发冲冠》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA additional content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《满江红 (怒发冲冠)》，传统题岳飞；页面明示此词是否为岳飞作未有定论，一说为明人假借岳飞之名而作。",
+        "url": "https://zh.wikisource.org/wiki/%E6%BB%BF%E6%B1%9F%E7%B4%85_(%E6%80%92%E9%AB%AE%E8%A1%9D%E5%86%A0)",
+        "accessed_at": "2026-07-27",
+        "note": "公开文本来源；作者归属和版本异文均须进入人工研校，不得直接作为平台审定结论。"
+      }
+    ],
+    "created_at": "2026-07-27T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建额外候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《满江红·怒发冲冠》现代普通话 AI 基础朗读，作者岳飞。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：高昂、刚劲、忠愤强烈，但保持现代普通话清晰朗读，不做喊麦或戏曲腔。\n节奏与停顿：上阕由压抑到激越；“莫等闲”明显放慢；下阕短句有鼓点感，末句庄重收束。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：必须在生成元数据和审核说明中标注“传统题岳飞，作者归属未定”；“靖康”“贺兰山”“胡虏”“天阙”读准；不得模拟历史音。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.9,
+        "pitch": 0,
+        "emotion": "heroic",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

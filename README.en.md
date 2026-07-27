@@ -30,6 +30,11 @@ openpoem/
   schema/
     v0.1/
       poem-package.schema.json
+    v0.2/
+      poem-package.schema.json
+  templates/
+    theme-prompt-package-v1/
+      dingfengbo.json
   poems/
     tang/
       dufu/
@@ -66,11 +71,16 @@ To add a poem:
 
 ## Current specification
 
-- ROPP Schema: `0.1.0`
+- Current ROPP Schema: `0.2.0`; the validator remains compatible with `0.1.0`
+- Theme Prompt Package: `1.0.0`
+- All 32 starter packages—the initial 30 plus *Song of the Great Wind* and *Man Jiang Hong*—now use ROPP `0.2.0`, with poem-line prompt packages, three image specifications, and layered soundscape prompts embedded in every poem
 - Specification: [简体中文](docs/spec.md) · [繁體中文](docs/spec.zh-Hant.md) · [English](docs/spec.en.md)
-- Schema: [schema/v0.1/poem-package.schema.json](schema/v0.1/poem-package.schema.json)
+- Schema: [schema/v0.2/poem-package.schema.json](schema/v0.2/poem-package.schema.json)
+- Prompt template: [templates/theme-prompt-package-v1/dingfengbo.json](templates/theme-prompt-package-v1/dingfengbo.json)
 
 The `0.x` series is experimental. Breaking changes will include migration guidance and will not silently redefine existing fields.
+
+ROPP `0.2.0` permits AI-assisted offline generation of background-image and modern artistic soundscape candidates. Outputs must retain prompts, model details, hashes, and content credentials and pass rights, safety, and human review before platform publication. Runtime generation and automatic publication remain prohibited.
 
 ## Licensing
 

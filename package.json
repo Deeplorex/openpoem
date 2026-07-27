@@ -1,10 +1,11 @@
 {
   "name": "openpoem",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Open, validated, and traceable Chinese classical poetry data packages.",
   "type": "module",
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "validate": "node tools/validate.mjs"
   },
   "engines": {
@@ -12,4 +13,3 @@
   },
   "license": "SEE LICENSE IN LICENSE"
 }
-

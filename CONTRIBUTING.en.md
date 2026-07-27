@@ -16,6 +16,7 @@ Suitable contributions include:
 - Systems, periods, regions, evidence, and recordings for historical-pronunciation candidates.
 - Properly licensed audio, images, scans, and font assets.
 - Scene themes clearly labeled as modern artistic expression.
+- Candidate background images and modern artistic soundscapes generated offline from a Theme Prompt Package, with complete provenance and human review.
 
 Do not submit:
 
@@ -80,6 +81,8 @@ AI-assisted organization is allowed only when contributors:
 - Describe which steps used AI.
 - Have a human review every line of text, both Chinese scripts, sources, and translations.
 - Do not use AI to fabricate source editions, quotations, page numbers, expert identities, or permissions.
+- Use a Theme Prompt Package for generated background images or soundscapes, and record the provider, model, prompts, inputs, output hash, and human-review status in the asset's `ai_generation`.
+- Submit only offline-generated candidate assets; runtime generation, automatic publication, and purported historically authentic soundscapes are prohibited.
 
 ## 6. Local validation
 
@@ -93,6 +96,7 @@ Validation covers:
 - Stable IDs and internal references.
 - Prohibited platform fields.
 - Local asset paths and SHA-256 hashes.
+- Theme Prompt Package, generated-asset provenance, and internal references.
 
 Passing technical validation does not constitute academic or copyright approval.
 

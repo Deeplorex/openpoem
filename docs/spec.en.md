@@ -4,8 +4,8 @@
 
 > Default language: Simplified Chinese. All three language versions must preserve the same field semantics; the machine-readable Schema is authoritative for structural validation.
 
-Version: v0.1  
-Date: 2026-07-25  
+Version: v0.2
+Date: 2026-07-27
 English name: ResonA Open Poem Package (ROPP)
 
 ## 1. Purpose
@@ -55,6 +55,11 @@ This repository provides:
 schema/
   v0.1/
     poem-package.schema.json
+  v0.2/
+    poem-package.schema.json
+templates/
+  theme-prompt-package-v1/
+    dingfengbo.json
 poems/
   tang/
     dufu/
@@ -64,7 +69,7 @@ tools/
   validate.mjs
 ```
 
-The JSON Schema uses [Draft 2020-12](https://json-schema.org/draft/2020-12). The first Schema version is `0.1.0`, and every package must declare its `schema_version`.
+The JSON Schema uses [Draft 2020-12](https://json-schema.org/draft/2020-12). The current Schema version is `0.2.0`; the validator remains compatible with `0.1.0`, and every package must declare its `schema_version`.
 
 ## 4. Package directory
 
@@ -197,6 +202,20 @@ May include:
 
 Every visual and soundscape must be labeled as a “modern artistic scene design.” It must not claim to reconstruct a historical scene or provide the poem’s only interpretation.
 
+#### 6.3.1 Theme Prompt Package v1
+
+ROPP `0.2.0` adds `scene.themes[].prompt_package`. Its fixed `prompt_package_version` is `1.0.0`, and it records:
+
+- Creative intent, visual anchors, exclusions, and poem line references.
+- Semantic segments and their timing, scene state, and image or sound cues.
+- Image prompts for master, mobile, and reduced-motion outputs.
+- Soundscape prompts for ambience layers, excluding speech and historical-pronunciation simulation.
+- Output asset references, generation policy, content credentials, and a human-review checklist.
+
+Prompt packages are production specifications, not publishable assets by themselves. They may be used offline to generate candidate background images and modern artistic soundscapes. Generated outputs must be declared in `assets`, retain provider/model/prompt/input/hash provenance in `ai_generation`, pass human review, and enter the ordinary rights and publication workflow. Runtime generation and automatic publication are prohibited.
+
+The reference template is [`templates/theme-prompt-package-v1/dingfengbo.json`](../templates/theme-prompt-package-v1/dingfengbo.json).
+
 ### 6.4 Interpretation: `interpretation`
 
 May include:
@@ -240,6 +259,7 @@ The importer also checks:
 - Media type matches the extension and file contents.
 - Audio is decodable and has a reasonable duration.
 - Images contain no malicious payload or excessive pixel dimensions.
+- AI-generated images and soundscapes retain prompt-package, provider, model, input, output-hash, content-credential, and human-review metadata.
 
 ### 7.2 Licensing
 
@@ -426,6 +446,14 @@ The first rich-text version accepts only plain text and restricted Markdown, not
 - Automatic retrieval of external audio, images, or scans.
 - Full TEI import/export.
 - Arbitrary HTML, scripts, or plugin extensions.
+
+### 13.3 v0.2 additions
+
+- Add Theme Prompt Package `1.0.0` to `scene.themes[]`.
+- Upgrade all 32 starter packages—the initial 30 plus *Song of the Great Wind* and *Man Jiang Hong*—to `0.2.0`, with a complete prompt package embedded in each theme.
+- Allow offline AI generation of candidate background images and modern artistic soundscapes.
+- Require provenance, rights, content credentials where available, human review, and explicit asset references for generated outputs.
+- Keep runtime generation, automatic publication, and historical-pronunciation generation prohibited.
 
 ## 14. Acceptance criteria
 

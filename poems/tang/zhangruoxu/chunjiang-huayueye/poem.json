@@ -1,0 +1,850 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "tang-zhangruoxu-chunjiang-huayueye",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "春江花月夜 MVP 批次 C 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "tang-zhangruoxu-chunjiang-huayueye",
+    "title": "春江花月夜",
+    "author": {
+      "name": "张若虚",
+      "dynasty": "唐",
+      "author_id": "tang-zhangruoxu"
+    },
+    "genre": "七言歌行",
+    "language": "zh",
+    "tags": [
+      "moon",
+      "river",
+      "spring",
+      "long-poem"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《春江花月夜》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用公开通行文本；底本版本、卷次和异文仍待正式内容编辑复核。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库通行文本，按相邻两句合为十八行，便于播放器和长篇沉浸节奏控制。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "春江潮水連海平，海上明月共潮生。",
+        "zh_hans": "春江潮水连海平，海上明月共潮生。",
+        "zh_hant": "春江潮水連海平，海上明月共潮生。"
+      },
+      {
+        "line_id": "l02",
+        "base": "灩灩隨波千萬里，何處春江無月明。",
+        "zh_hans": "滟滟随波千万里，何处春江无月明。",
+        "zh_hant": "灩灩隨波千萬里，何處春江無月明。"
+      },
+      {
+        "line_id": "l03",
+        "base": "江流宛轉繞芳甸，月照花林皆似霰。",
+        "zh_hans": "江流宛转绕芳甸，月照花林皆似霰。",
+        "zh_hant": "江流宛轉繞芳甸，月照花林皆似霰。"
+      },
+      {
+        "line_id": "l04",
+        "base": "空裏流霜不覺飛，汀上白沙看不見。",
+        "zh_hans": "空里流霜不觉飞，汀上白沙看不见。",
+        "zh_hant": "空裏流霜不覺飛，汀上白沙看不見。"
+      },
+      {
+        "line_id": "l05",
+        "base": "江天一色無纖塵，皎皎空中孤月輪。",
+        "zh_hans": "江天一色无纤尘，皎皎空中孤月轮。",
+        "zh_hant": "江天一色無纖塵，皎皎空中孤月輪。"
+      },
+      {
+        "line_id": "l06",
+        "base": "江畔何人初見月，江月何年初照人。",
+        "zh_hans": "江畔何人初见月，江月何年初照人。",
+        "zh_hant": "江畔何人初見月，江月何年初照人。"
+      },
+      {
+        "line_id": "l07",
+        "base": "人生代代無窮已，江月年年只相似。",
+        "zh_hans": "人生代代无穷已，江月年年只相似。",
+        "zh_hant": "人生代代無窮已，江月年年只相似。"
+      },
+      {
+        "line_id": "l08",
+        "base": "不知江月待何人，但見長江送流水。",
+        "zh_hans": "不知江月待何人，但见长江送流水。",
+        "zh_hant": "不知江月待何人，但見長江送流水。"
+      },
+      {
+        "line_id": "l09",
+        "base": "白雲一片去悠悠，青楓浦上不勝愁。",
+        "zh_hans": "白云一片去悠悠，青枫浦上不胜愁。",
+        "zh_hant": "白雲一片去悠悠，青楓浦上不勝愁。"
+      },
+      {
+        "line_id": "l10",
+        "base": "誰家今夜扁舟子，何處相思明月樓。",
+        "zh_hans": "谁家今夜扁舟子，何处相思明月楼。",
+        "zh_hant": "誰家今夜扁舟子，何處相思明月樓。"
+      },
+      {
+        "line_id": "l11",
+        "base": "可憐樓上月徘徊，應照離人妝鏡臺。",
+        "zh_hans": "可怜楼上月徘徊，应照离人妆镜台。",
+        "zh_hant": "可憐樓上月徘徊，應照離人妝鏡臺。"
+      },
+      {
+        "line_id": "l12",
+        "base": "玉戶簾中卷不去，搗衣砧上拂還來。",
+        "zh_hans": "玉户帘中卷不去，捣衣砧上拂还来。",
+        "zh_hant": "玉戶簾中卷不去，搗衣砧上拂還來。"
+      },
+      {
+        "line_id": "l13",
+        "base": "此時相望不相聞，願逐月華流照君。",
+        "zh_hans": "此时相望不相闻，愿逐月华流照君。",
+        "zh_hant": "此時相望不相聞，願逐月華流照君。"
+      },
+      {
+        "line_id": "l14",
+        "base": "鴻雁長飛光不度，魚龍潛躍水成文。",
+        "zh_hans": "鸿雁长飞光不度，鱼龙潜跃水成文。",
+        "zh_hant": "鴻雁長飛光不度，魚龍潛躍水成文。"
+      },
+      {
+        "line_id": "l15",
+        "base": "昨夜閒潭夢落花，可憐春半不還家。",
+        "zh_hans": "昨夜闲潭梦落花，可怜春半不还家。",
+        "zh_hant": "昨夜閒潭夢落花，可憐春半不還家。"
+      },
+      {
+        "line_id": "l16",
+        "base": "江水流春去欲盡，江潭落月復西斜。",
+        "zh_hans": "江水流春去欲尽，江潭落月复西斜。",
+        "zh_hant": "江水流春去欲盡，江潭落月復西斜。"
+      },
+      {
+        "line_id": "l17",
+        "base": "斜月沉沉藏海霧，碣石瀟湘無限路。",
+        "zh_hans": "斜月沉沉藏海雾，碣石潇湘无限路。",
+        "zh_hant": "斜月沉沉藏海霧，碣石瀟湘無限路。"
+      },
+      {
+        "line_id": "l18",
+        "base": "不知乘月幾人歸，落月搖情滿江樹。",
+        "zh_hans": "不知乘月几人归，落月摇情满江树。",
+        "zh_hant": "不知乘月幾人歸，落月搖情滿江樹。"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "初唐至盛唐之际",
+      "place": "春江、月夜与想象中的离人空间",
+      "life_stage": "宫体余绪向盛唐气象转换的代表篇章",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "spring",
+      "moon-night",
+      "mist"
+    ],
+    "geography_space_tags": [
+      "river",
+      "sea",
+      "moonlit-tower"
+    ],
+    "era_atmosphere_tags": [
+      "tang"
+    ],
+    "mindset_spirit_tags": [
+      "longing",
+      "cosmic-reflection",
+      "melancholy"
+    ],
+    "mood_interpretation": "江、海、月、花从自然景观扩展到宇宙追问，再折入游子思妇的相望。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-spring-river-moon",
+        "name": "春江月潮",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "river",
+          "moon",
+          "flower"
+        ],
+        "palette": [
+          "moon-white",
+          "river-blue",
+          "flower-silver"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式降低水面反光和月相移动，长篇播放保持逐行高亮清晰。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "prompt-spring-river-moon",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l01",
+            "l02",
+            "l03",
+            "l04",
+            "l05",
+            "l06",
+            "l07",
+            "l08",
+            "l09",
+            "l10",
+            "l11",
+            "l12",
+            "l13",
+            "l14",
+            "l15",
+            "l16",
+            "l17",
+            "l18"
+          ],
+          "creative_direction": {
+            "concept": "围绕《春江花月夜》的“春江月潮”主题展开，以春江潮月、花林如霰、落月江树为视觉锚点。江、海、月、花从自然景观扩展到宇宙追问，再折入游子思妇的相望。",
+            "historical_boundary": "只采用诗文、已列来源和作者处境中可支持的线索：初唐至盛唐之际；春江、月夜与想象中的离人空间；宫体余绪向盛唐气象转换的代表篇章。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节；画面不得声称复原真实历史现场或提供唯一解释。",
+            "visual_style": "采用当代水墨、纸本颗粒与克制的空间分层，主色依据 moon-white、river-blue、flower-silver。保留足够留白供正文和播放器叠加，动态元素必须可拆分并有静态降级。",
+            "emotional_arc": "这首长篇以春江月夜串联宇宙、生命、离别和归思，是 MVP 长篇沉浸内容的旗舰样本。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得生成作者真实肖像、虚构文物、史料或学术证据",
+              "不得出现现代物件、错误文字、书法、印章、Logo 或可见水印",
+              "不得采用影视海报、仙侠、游戏战斗或旅游宣传构图",
+              "不得让装饰遮挡诗文、播放器或无障碍控件"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "segment-l01-l03",
+              "line_ids": [
+                "l01",
+                "l02",
+                "l03"
+              ],
+              "phrases": [
+                "春江潮水连海平，海上明月共潮生。",
+                "滟滟随波千万里，何处春江无月明。",
+                "江流宛转绕芳甸，月照花林皆似霰。"
+              ],
+              "meaning": "潮水、海面和明月同起，开篇铺开宏阔景象；月光随波远去，春江无处不明；江流绕过花林，月色照出如霰的质感",
+              "emotion": "昂扬、开阔",
+              "scene_cues": [
+                "春江潮月",
+                "诗句画面：春江潮水连海平，海上明月共潮生。",
+                "诗句画面：滟滟随波千万里，何处春江无月明。",
+                "诗句画面：江流宛转绕芳甸，月照花林皆似霰。"
+              ],
+              "intensity": 0.82
+            },
+            {
+              "segment_id": "segment-l04-l06",
+              "line_ids": [
+                "l04",
+                "l05",
+                "l06"
+              ],
+              "phrases": [
+                "空里流霜不觉飞，汀上白沙看不见。",
+                "江天一色无纤尘，皎皎空中孤月轮。",
+                "江畔何人初见月，江月何年初照人。"
+              ],
+              "meaning": "月光如霜，白沙也被照到不可分辨；江天澄澈，孤月成为中心；由谁初见月，引出人与宇宙的追问",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "花林如霰",
+                "诗句画面：空里流霜不觉飞，汀上白沙看不见。",
+                "诗句画面：江天一色无纤尘，皎皎空中孤月轮。",
+                "诗句画面：江畔何人初见月，江月何年初照人。"
+              ],
+              "intensity": 0.34
+            },
+            {
+              "segment_id": "segment-l07-l09",
+              "line_ids": [
+                "l07",
+                "l08",
+                "l09"
+              ],
+              "phrases": [
+                "人生代代无穷已，江月年年只相似。",
+                "不知江月待何人，但见长江送流水。",
+                "白云一片去悠悠，青枫浦上不胜愁。"
+              ],
+              "meaning": "人生代代不息，江月年年相似；江月无言，长江只送流水；白云远去，青枫浦生愁",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "落月江树",
+                "诗句画面：人生代代无穷已，江月年年只相似。",
+                "诗句画面：不知江月待何人，但见长江送流水。",
+                "诗句画面：白云一片去悠悠，青枫浦上不胜愁。"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "segment-l10-l12",
+              "line_ids": [
+                "l10",
+                "l11",
+                "l12"
+              ],
+              "phrases": [
+                "谁家今夜扁舟子，何处相思明月楼。",
+                "可怜楼上月徘徊，应照离人妆镜台。",
+                "玉户帘中卷不去，捣衣砧上拂还来。"
+              ],
+              "meaning": "扁舟游子与月楼思妇相互牵连；月光徘徊楼上，照见离人的妆台；月光卷不走、拂还来，写相思难遣",
+              "emotion": "思念、回望",
+              "scene_cues": [
+                "春江潮月",
+                "诗句画面：谁家今夜扁舟子，何处相思明月楼。",
+                "诗句画面：可怜楼上月徘徊，应照离人妆镜台。",
+                "诗句画面：玉户帘中卷不去，捣衣砧上拂还来。"
+              ],
+              "intensity": 0.59
+            },
+            {
+              "segment_id": "segment-l13-l15",
+              "line_ids": [
+                "l13",
+                "l14",
+                "l15"
+              ],
+              "phrases": [
+                "此时相望不相闻，愿逐月华流照君。",
+                "鸿雁长飞光不度，鱼龙潜跃水成文。",
+                "昨夜闲潭梦落花，可怜春半不还家。"
+              ],
+              "meaning": "相望而不能相闻，只愿随月光照向对方；鸿雁鱼龙都不能真正传递音信；梦见落花，春半不归更添惆怅",
+              "emotion": "思念、回望",
+              "scene_cues": [
+                "花林如霰",
+                "诗句画面：此时相望不相闻，愿逐月华流照君。",
+                "诗句画面：鸿雁长飞光不度，鱼龙潜跃水成文。",
+                "诗句画面：昨夜闲潭梦落花，可怜春半不还家。"
+              ],
+              "intensity": 0.53
+            },
+            {
+              "segment_id": "segment-l16-l18",
+              "line_ids": [
+                "l16",
+                "l17",
+                "l18"
+              ],
+              "phrases": [
+                "江水流春去欲尽，江潭落月复西斜。",
+                "斜月沉沉藏海雾，碣石潇湘无限路。",
+                "不知乘月几人归，落月摇情满江树。"
+              ],
+              "meaning": "江水送春将尽，月也西斜；斜月沉入海雾，远方道路无限；月下归人不可知，落月把情思摇满江树",
+              "emotion": "思念、回望",
+              "scene_cues": [
+                "落月江树",
+                "诗句画面：江水流春去欲尽，江潭落月复西斜。",
+                "诗句画面：斜月沉沉藏海雾，碣石潇湘无限路。",
+                "诗句画面：不知乘月几人归，落月摇情满江树。"
+              ],
+              "intensity": 0.44
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为唐张若虚《春江花月夜》创作“春江月潮”现代艺术化诗词背景。核心意象为春江潮月、花林如霰、落月江树；环境线索参考初唐至盛唐之际；春江、月夜与想象中的离人空间；宫体余绪向盛唐气象转换的代表篇章。采用当代水墨、克制矿物色与纸本肌理，色彩依据 moon-white、river-blue、flower-silver，建立清晰前中远景。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节。主体视觉放在左下或边缘，中央至右侧保持安静留白，便于叠加诗文，并允许前端分别控制风、雨、水、雾、光等效果。这是编辑性的现代意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用《春江花月夜》“春江月潮”主题和春江潮月、花林如霰、落月江树，重新设计竖向移动端构图。关键意象集中在中下部并保持层次，上下方为标题、诗文和播放器保留连续安全区域；保持 moon-white、river-blue、flower-silver 与当代水墨纸本风格，不增加原诗没有的新人物或新事件。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图机械裁切；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成《春江花月夜》“春江月潮”主题的静态低动态终帧，以春江潮月、花林如霰、落月江树表达完整诗意。画面边缘清晰、对比克制，不依赖粒子、雨线、闪烁、水波或镜头移动也能成立，并为正文保留稳定留白。",
+              "negative_prompt": "不要运动模糊、粒子轨迹、闪烁高光或必须依赖动画才能理解的元素；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-water",
+              "role": "water",
+              "prompt": "为《春江花月夜》“春江月潮”主题制作现代艺术化环境声候选。生成可无缝循环的自然流水独立层，水面与岸边细流层次清楚，不加入现代船机、音乐、人声或夸张洪水声。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-wind",
+              "role": "wind",
+              "prompt": "为《春江花月夜》“春江月潮”主题制作现代艺术化环境声候选。生成可无缝循环的自然风声独立层，强弱变化缓慢、空间开阔，不加入人声、音乐、现代机械或灾难化风暴效果。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-birds",
+              "role": "birds",
+              "prompt": "为《春江花月夜》“春江月潮”主题制作现代艺术化环境声候选。生成可无缝循环的疏朗自然鸟声层，鸣叫间隔宽松、距离有层次，不使用热带鸟群、旋律化编排或夸张立体声移动。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段、关键意象和提示词均可追溯到所引用诗句或已列来源",
+            "确认画面与环境声没有被表述为历史现场、作者真实形象或诗意唯一解释",
+            "检查图片不存在错误文字、可见水印、现代物件、畸变人物和文化误置",
+            "检查环境声不含朗读、对白、版权不明旋律、现代机械声或伪造历史音景",
+            "保留供应商、模型、请求摘要、输出摘要、内容凭据和人工修改记录",
+            "确认桌面、移动、低动态、纯文本和关闭环境声时均可完整使用",
+            "由非生成提交人完成视觉、听觉、权利、安全和无障碍审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "这首长篇以春江月夜串联宇宙、生命、离别和归思，是 MVP 长篇沉浸内容的旗舰样本。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "潮水、海面和明月同起，开篇铺开宏阔景象。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "月光随波远去，春江无处不明。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "江流绕过花林，月色照出如霰的质感。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "月光如霜，白沙也被照到不可分辨。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l05",
+        "text": "江天澄澈，孤月成为中心。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l06",
+        "text": "由谁初见月，引出人与宇宙的追问。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l07",
+        "text": "人生代代不息，江月年年相似。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l08",
+        "text": "江月无言，长江只送流水。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l09",
+        "text": "白云远去，青枫浦生愁。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l10",
+        "text": "扁舟游子与月楼思妇相互牵连。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l11",
+        "text": "月光徘徊楼上，照见离人的妆台。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l12",
+        "text": "月光卷不走、拂还来，写相思难遣。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l13",
+        "text": "相望而不能相闻，只愿随月光照向对方。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l14",
+        "text": "鸿雁鱼龙都不能真正传递音信。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l15",
+        "text": "梦见落花，春半不归更添惆怅。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l16",
+        "text": "江水送春将尽，月也西斜。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l17",
+        "text": "斜月沉入海雾，远方道路无限。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l18",
+        "text": "月下归人不可知，落月把情思摇满江树。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "霰：细小冰粒，此处形容月照花林的白亮。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "青枫浦：带离别意味的水边地名意象。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "捣衣砧：捣衣石，常引发思妇意象。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "碣石、潇湘：远隔南北的地名，表示路途辽远。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "春江潮月",
+      "花林如霰",
+      "落月江树"
+    ],
+    "cultural_concepts": [
+      "歌行",
+      "宇宙意识",
+      "游子思妇"
+    ],
+    "why_it_matters_today": "它用一轮月亮连接自然、时间和远方的人，适合展示长篇诗词的沉浸式阅读和逐句播放。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "Spring river tides join level with the sea; over the sea, the bright moon rises with the tide."
+          },
+          {
+            "line_id": "l02",
+            "text": "Shimmering light follows the waves for countless miles; where is a spring river without moonlight?"
+          },
+          {
+            "line_id": "l03",
+            "text": "The river winds around fragrant fields; moonlight on flowering woods seems like sleet."
+          },
+          {
+            "line_id": "l04",
+            "text": "Frost seems to flow in the air unnoticed; white sand on the islet can no longer be seen."
+          },
+          {
+            "line_id": "l05",
+            "text": "River and sky are one color, without a speck of dust; a lone bright moon hangs in the air."
+          },
+          {
+            "line_id": "l06",
+            "text": "Who by the river first saw the moon? In what year did the river moon first shine on people?"
+          },
+          {
+            "line_id": "l07",
+            "text": "Human generations go on without end; the river moon year after year is only similar."
+          },
+          {
+            "line_id": "l08",
+            "text": "I do not know whom the river moon awaits; I only see the Yangtze send flowing water away."
+          },
+          {
+            "line_id": "l09",
+            "text": "A piece of white cloud drifts far off; at Green Maple Ford, sorrow is hard to bear."
+          },
+          {
+            "line_id": "l10",
+            "text": "Whose traveler in a small boat tonight? Where is the moonlit tower of longing?"
+          },
+          {
+            "line_id": "l11",
+            "text": "Pitiable moonlight lingers over the tower; it must shine on the dressing mirror of one apart."
+          },
+          {
+            "line_id": "l12",
+            "text": "In jade curtains it cannot be rolled away; on the washing stone it is brushed off and returns."
+          },
+          {
+            "line_id": "l13",
+            "text": "At this moment they gaze at each other yet cannot hear each other; I wish to follow moonlight and shine on you."
+          },
+          {
+            "line_id": "l14",
+            "text": "Wild geese fly long, but light cannot cross; fish and dragons leap hidden, making patterns on the water."
+          },
+          {
+            "line_id": "l15",
+            "text": "Last night by the quiet pool I dreamed of falling flowers; alas, spring is half gone and I have not returned home."
+          },
+          {
+            "line_id": "l16",
+            "text": "River water carries spring away until it nearly ends; over the river pool the setting moon again slants west."
+          },
+          {
+            "line_id": "l17",
+            "text": "The slanting moon sinks deep, hidden in sea mist; between Jieshi and Xiaoxiang the roads are endless."
+          },
+          {
+            "line_id": "l18",
+            "text": "I do not know how many return riding the moon; the falling moon shakes feeling through the riverside trees."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "tang-zhangruoxu-chunjiang-huayueye",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句和底本归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "tang-zhangruoxu-chunjiang-huayueye",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁和异文后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "translation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "张若虚《春江花月夜》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA MVP batch C content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《春江花月夜》，作者张若虚。",
+        "url": "https://zh.wikisource.org/wiki/春江花月夜",
+        "accessed_at": "2026-07-26",
+        "note": "公开文本来源；正式发布前仍须人工核对具体版本和标点。"
+      }
+    ],
+    "created_at": "2026-07-26T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建 MVP 批次 C 候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《春江花月夜》现代普通话 AI 基础朗读，作者张若虚。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：清澈、流动、辽阔，长篇要有层次，从自然月色转入人生追问和离别相思。\n节奏与停顿：每行两句之间微停，行间停 700ms；第六至八行放慢形成哲思段，后半相思段更柔和。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：“滟滟”“霰”“汀”“砧”“碣石”“潇湘”读准；长篇不得漏行或重复。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.9,
+        "pitch": 0,
+        "emotion": "reflective",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

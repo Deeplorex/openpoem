@@ -1,0 +1,506 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "tang-chenziang-deng-youzhou-tai-ge",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "登幽州台歌 MVP 批次 C 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "tang-chenziang-deng-youzhou-tai-ge",
+    "title": "登幽州台歌",
+    "author": {
+      "name": "陈子昂",
+      "dynasty": "初唐",
+      "author_id": "tang-chenziang"
+    },
+    "genre": "杂言古诗",
+    "language": "zh",
+    "tags": [
+      "solitude",
+      "history",
+      "tower",
+      "tang"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《登幽州台歌》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用公开通行文本；底本版本、卷次和异文仍待正式内容编辑复核。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库通行文本，按四句拆行；末句保留“怆然”通行写法。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "前不見古人",
+        "zh_hans": "前不见古人",
+        "zh_hant": "前不見古人"
+      },
+      {
+        "line_id": "l02",
+        "base": "後不見來者",
+        "zh_hans": "后不见来者",
+        "zh_hant": "後不見來者"
+      },
+      {
+        "line_id": "l03",
+        "base": "念天地之悠悠",
+        "zh_hans": "念天地之悠悠",
+        "zh_hant": "念天地之悠悠"
+      },
+      {
+        "line_id": "l04",
+        "base": "獨愴然而涕下",
+        "zh_hans": "独怆然而涕下",
+        "zh_hant": "獨愴然而涕下"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "初唐",
+      "place": "幽州台",
+      "life_stage": "政治理想受挫语境",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "open-sky"
+    ],
+    "geography_space_tags": [
+      "tower",
+      "vast-heaven-earth"
+    ],
+    "era_atmosphere_tags": [
+      "early-tang"
+    ],
+    "mindset_spirit_tags": [
+      "loneliness",
+      "historical-depth",
+      "sorrow"
+    ],
+    "mood_interpretation": "古人与来者都不可见，个体被放在悠悠天地之中，孤独感因时间尺度而加深。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-empty-tower-time",
+        "name": "幽州旷望",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "tower",
+          "sky",
+          "history"
+        ],
+        "palette": [
+          "stone-gray",
+          "sky-blue",
+          "ink-black"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式保留空旷背景，关闭强透视推拉。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "prompt-empty-tower-time",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l01",
+            "l02",
+            "l03",
+            "l04"
+          ],
+          "creative_direction": {
+            "concept": "围绕《登幽州台歌》的“幽州旷望”主题展开，以幽州高台、悠悠天地、独自涕下为视觉锚点。古人与来者都不可见，个体被放在悠悠天地之中，孤独感因时间尺度而加深。",
+            "historical_boundary": "只采用诗文、已列来源和作者处境中可支持的线索：初唐；幽州台；政治理想受挫语境。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节；画面不得声称复原真实历史现场或提供唯一解释。",
+            "visual_style": "采用当代水墨、纸本颗粒与克制的空间分层，主色依据 stone-gray、sky-blue、ink-black。保留足够留白供正文和播放器叠加，动态元素必须可拆分并有静态降级。",
+            "emotional_arc": "这首短歌用极少文字打开前后无尽的时间，并把诗人的孤独放在天地之间。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得生成作者真实肖像、虚构文物、史料或学术证据",
+              "不得出现现代物件、错误文字、书法、印章、Logo 或可见水印",
+              "不得采用影视海报、仙侠、游戏战斗或旅游宣传构图",
+              "不得让装饰遮挡诗文、播放器或无障碍控件"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "segment-l01",
+              "line_ids": [
+                "l01"
+              ],
+              "phrases": [
+                "前不见古人"
+              ],
+              "meaning": "向前看不见古代贤者",
+              "emotion": "进入、铺陈",
+              "scene_cues": [
+                "幽州高台",
+                "诗句画面：前不见古人"
+              ],
+              "intensity": 0.44
+            },
+            {
+              "segment_id": "segment-l02",
+              "line_ids": [
+                "l02"
+              ],
+              "phrases": [
+                "后不见来者"
+              ],
+              "meaning": "向后看不见理解自己的后来者",
+              "emotion": "展开、转折",
+              "scene_cues": [
+                "悠悠天地",
+                "诗句画面：后不见来者"
+              ],
+              "intensity": 0.58
+            },
+            {
+              "segment_id": "segment-l03",
+              "line_ids": [
+                "l03"
+              ],
+              "phrases": [
+                "念天地之悠悠"
+              ],
+              "meaning": "天地长久无边，时间尺度忽然扩大",
+              "emotion": "安静、澄明",
+              "scene_cues": [
+                "独自涕下",
+                "诗句画面：念天地之悠悠"
+              ],
+              "intensity": 0.34
+            },
+            {
+              "segment_id": "segment-l04",
+              "line_ids": [
+                "l04"
+              ],
+              "phrases": [
+                "独怆然而涕下"
+              ],
+              "meaning": "诗人独自悲怆落泪，情绪集中爆发",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "幽州高台",
+                "诗句画面：独怆然而涕下"
+              ],
+              "intensity": 0.68
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为初唐陈子昂《登幽州台歌》创作“幽州旷望”现代艺术化诗词背景。核心意象为幽州高台、悠悠天地、独自涕下；环境线索参考初唐；幽州台；政治理想受挫语境。采用当代水墨、克制矿物色与纸本肌理，色彩依据 stone-gray、sky-blue、ink-black，建立清晰前中远景。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节。主体视觉放在左下或边缘，中央至右侧保持安静留白，便于叠加诗文，并允许前端分别控制风、雨、水、雾、光等效果。这是编辑性的现代意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用《登幽州台歌》“幽州旷望”主题和幽州高台、悠悠天地、独自涕下，重新设计竖向移动端构图。关键意象集中在中下部并保持层次，上下方为标题、诗文和播放器保留连续安全区域；保持 stone-gray、sky-blue、ink-black 与当代水墨纸本风格，不增加原诗没有的新人物或新事件。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图机械裁切；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成《登幽州台歌》“幽州旷望”主题的静态低动态终帧，以幽州高台、悠悠天地、独自涕下表达完整诗意。画面边缘清晰、对比克制，不依赖粒子、雨线、闪烁、水波或镜头移动也能成立，并为正文保留稳定留白。",
+              "negative_prompt": "不要运动模糊、粒子轨迹、闪烁高光或必须依赖动画才能理解的元素；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-wind",
+              "role": "wind",
+              "prompt": "为《登幽州台歌》“幽州旷望”主题制作现代艺术化环境声候选。生成可无缝循环的自然风声独立层，强弱变化缓慢、空间开阔，不加入人声、音乐、现代机械或灾难化风暴效果。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段、关键意象和提示词均可追溯到所引用诗句或已列来源",
+            "确认画面与环境声没有被表述为历史现场、作者真实形象或诗意唯一解释",
+            "检查图片不存在错误文字、可见水印、现代物件、畸变人物和文化误置",
+            "检查环境声不含朗读、对白、版权不明旋律、现代机械声或伪造历史音景",
+            "保留供应商、模型、请求摘要、输出摘要、内容凭据和人工修改记录",
+            "确认桌面、移动、低动态、纯文本和关闭环境声时均可完整使用",
+            "由非生成提交人完成视觉、听觉、权利、安全和无障碍审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "这首短歌用极少文字打开前后无尽的时间，并把诗人的孤独放在天地之间。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "向前看不见古代贤者。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "向后看不见理解自己的后来者。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "天地长久无边，时间尺度忽然扩大。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "诗人独自悲怆落泪，情绪集中爆发。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "幽州台：古迹台名，承载历史凭吊意味。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "悠悠：长远无穷。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "怆然：悲伤的样子。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "幽州高台",
+      "悠悠天地",
+      "独自涕下"
+    ],
+    "cultural_concepts": [
+      "登临诗",
+      "怀古",
+      "孤独意识"
+    ],
+    "why_it_matters_today": "它浓缩了才志无人理解时的孤独，也适合展示极简文本如何制造巨大空间。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "Before me, I do not see the ancients."
+          },
+          {
+            "line_id": "l02",
+            "text": "Behind me, I do not see those yet to come."
+          },
+          {
+            "line_id": "l03",
+            "text": "Thinking of heaven and earth so endless,"
+          },
+          {
+            "line_id": "l04",
+            "text": "Alone, sorrowfully, I shed tears."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "tang-chenziang-deng-youzhou-tai-ge",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句和底本归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "tang-chenziang-deng-youzhou-tai-ge",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁和异文后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "translation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "陈子昂《登幽州台歌》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA MVP batch C content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《登幽州台歌》，作者陈子昂。",
+        "url": "https://zh.wikisource.org/wiki/登幽州臺歌",
+        "accessed_at": "2026-07-26",
+        "note": "公开文本来源；正式发布前仍须人工核对具体版本和标点。"
+      }
+    ],
+    "created_at": "2026-07-26T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建 MVP 批次 C 候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《登幽州台歌》现代普通话 AI 基础朗读，作者陈子昂。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：低沉、开阔、孤直，不哭喊，读出时间压迫感。\n节奏与停顿：前两句短促留白；第三句拉长；末句压低并自然收尾。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：“幽州台”“怆然”读准；不要做舞台夸张腔。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.9,
+        "pitch": 0,
+        "emotion": "solemn",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

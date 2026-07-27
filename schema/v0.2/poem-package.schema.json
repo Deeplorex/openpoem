@@ -1,0 +1,1644 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:resona:schema:open-poem-package:0.2.0",
+  "title": "ResonA Open Poem Package",
+  "description": "响古单首诗词开放交换数据包。评分、声望、审校结论和发布状态不属于本 Schema。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package_id",
+    "package_version",
+    "package_rights_id",
+    "submission",
+    "poem",
+    "text",
+    "rights",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "package_id": {
+      "$ref": "#/$defs/stable_id"
+    },
+    "package_version": {
+      "$ref": "#/$defs/semver"
+    },
+    "package_rights_id": {
+      "$ref": "#/$defs/id_ref"
+    },
+    "submission": {
+      "$ref": "#/$defs/submission"
+    },
+    "poem": {
+      "$ref": "#/$defs/poem"
+    },
+    "text": {
+      "$ref": "#/$defs/text"
+    },
+    "sound": {
+      "$ref": "#/$defs/sound"
+    },
+    "scene": {
+      "$ref": "#/$defs/scene"
+    },
+    "interpretation": {
+      "$ref": "#/$defs/interpretation"
+    },
+    "collation": {
+      "$ref": "#/$defs/collation"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      },
+      "uniqueItems": true
+    },
+    "rights": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/rights"
+      }
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "extensions": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^x-[a-z0-9][a-z0-9-]*$"
+      },
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "stable_id": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 96,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "semver": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "non_empty_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    },
+    "short_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "prompt_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "id_ref": {
+      "$ref": "#/$defs/stable_id"
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "citation"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "citation": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contributor_id",
+        "display_name",
+        "role"
+      ],
+      "properties": {
+        "contributor_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "display_name": {
+          "$ref": "#/$defs/short_text"
+        },
+        "role": {
+          "enum": [
+            "contributor",
+            "editor",
+            "translator",
+            "reciter",
+            "researcher",
+            "institution"
+          ]
+        },
+        "profile_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "identity_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "submission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "summary",
+        "declared_ai_assistance"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "create",
+            "update"
+          ]
+        },
+        "target_poem_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "summary": {
+          "$ref": "#/$defs/short_text"
+        },
+        "declared_ai_assistance": {
+          "type": "boolean"
+        },
+        "ai_assistance_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "poem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "poem_id",
+        "title",
+        "author",
+        "language"
+      ],
+      "properties": {
+        "poem_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "title": {
+          "$ref": "#/$defs/short_text"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/short_text"
+        },
+        "author": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "dynasty"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/short_text"
+            },
+            "dynasty": {
+              "$ref": "#/$defs/short_text"
+            },
+            "author_id": {
+              "$ref": "#/$defs/stable_id"
+            }
+          }
+        },
+        "genre": {
+          "$ref": "#/$defs/short_text"
+        },
+        "language": {
+          "const": "zh"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "witness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "witness_id",
+        "title",
+        "source_refs",
+        "responsibility",
+        "rights_id"
+      ],
+      "properties": {
+        "witness_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "title": {
+          "$ref": "#/$defs/short_text"
+        },
+        "source_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "date_note": {
+          "$ref": "#/$defs/short_text"
+        },
+        "responsibility": {
+          "$ref": "#/$defs/short_text"
+        },
+        "rights_id": {
+          "$ref": "#/$defs/id_ref"
+        }
+      }
+    },
+    "text_line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line_id",
+        "base",
+        "zh_hans",
+        "zh_hant"
+      ],
+      "properties": {
+        "line_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "base": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "zh_hans": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "zh_hant": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "display_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "text_variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "variant_id",
+        "line_id",
+        "lemma",
+        "reading",
+        "variant_type",
+        "witness_ids"
+      ],
+      "properties": {
+        "variant_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "line_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "lemma": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "reading": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "variant_type": {
+          "enum": [
+            "substantive",
+            "orthographic",
+            "loan-character",
+            "punctuation",
+            "segmentation"
+          ]
+        },
+        "witness_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "editorial_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base_witness_id",
+        "witnesses",
+        "edition_note",
+        "lines",
+        "script_review"
+      ],
+      "properties": {
+        "base_witness_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "witnesses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/witness"
+          }
+        },
+        "edition_note": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text_line"
+          }
+        },
+        "script_review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "reviewer_contributor_ids"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pending",
+                "reviewed",
+                "needs_revision"
+              ]
+            },
+            "reviewer_contributor_ids": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/id_ref"
+              },
+              "uniqueItems": true
+            },
+            "note": {
+              "$ref": "#/$defs/short_text"
+            }
+          }
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text_variant"
+          }
+        }
+      }
+    },
+    "asset_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "rights_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "rights_id": {
+          "$ref": "#/$defs/id_ref"
+        }
+      }
+    },
+    "modern_audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audio_id",
+        "nature",
+        "contributor_id",
+        "asset"
+      ],
+      "properties": {
+        "audio_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "nature": {
+          "enum": [
+            "ai-baseline",
+            "human-performance"
+          ]
+        },
+        "contributor_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "style_note": {
+          "$ref": "#/$defs/short_text"
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "asset": {
+          "$ref": "#/$defs/asset_reference"
+        }
+      }
+    },
+    "historical_audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audio_id",
+        "nature",
+        "contributor_id",
+        "contributor_identity_type",
+        "phonology_system",
+        "assumed_era",
+        "assumed_region",
+        "reference_source_ids",
+        "confidence",
+        "known_disputes",
+        "asset"
+      ],
+      "properties": {
+        "audio_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "nature": {
+          "enum": [
+            "reconstruction-reference",
+            "enthusiast-candidate"
+          ]
+        },
+        "contributor_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "contributor_identity_type": {
+          "enum": [
+            "enthusiast",
+            "established-contributor",
+            "invited-reviewer",
+            "expert"
+          ]
+        },
+        "phonology_system": {
+          "$ref": "#/$defs/short_text"
+        },
+        "assumed_era": {
+          "$ref": "#/$defs/short_text"
+        },
+        "assumed_region": {
+          "$ref": "#/$defs/short_text"
+        },
+        "reference_source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "disputed"
+          ]
+        },
+        "known_disputes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/short_text"
+          }
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "asset": {
+          "$ref": "#/$defs/asset_reference"
+        }
+      }
+    },
+    "soundscape": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "soundscape_id",
+        "label",
+        "asset"
+      ],
+      "properties": {
+        "soundscape_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "label": {
+          "const": "现代艺术化意境设计"
+        },
+        "description": {
+          "$ref": "#/$defs/short_text"
+        },
+        "asset": {
+          "$ref": "#/$defs/asset_reference"
+        }
+      }
+    },
+    "sound": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "modern_mandarin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/modern_audio"
+          }
+        },
+        "historical_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/historical_audio"
+          }
+        },
+        "soundscapes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/soundscape"
+          }
+        }
+      }
+    },
+    "author_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "time": {
+          "$ref": "#/$defs/short_text"
+        },
+        "place": {
+          "$ref": "#/$defs/short_text"
+        },
+        "life_stage": {
+          "$ref": "#/$defs/short_text"
+        },
+        "event": {
+          "$ref": "#/$defs/short_text"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "normalized_number": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "safe_area": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "y": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "width": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "height": {
+          "$ref": "#/$defs/normalized_number"
+        }
+      }
+    },
+    "theme_semantic_segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segment_id",
+        "line_ids",
+        "phrases",
+        "meaning",
+        "emotion",
+        "scene_cues",
+        "intensity"
+      ],
+      "properties": {
+        "segment_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "line_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "phrases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/short_text"
+          }
+        },
+        "meaning": {
+          "$ref": "#/$defs/short_text"
+        },
+        "emotion": {
+          "$ref": "#/$defs/short_text"
+        },
+        "scene_cues": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/short_text"
+          }
+        },
+        "intensity": {
+          "$ref": "#/$defs/normalized_number"
+        }
+      }
+    },
+    "theme_image_prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt_id",
+        "purpose",
+        "prompt"
+      ],
+      "properties": {
+        "prompt_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "purpose": {
+          "enum": [
+            "background-master",
+            "background-desktop",
+            "background-mobile",
+            "thumbnail",
+            "share-card",
+            "reduced-motion",
+            "texture",
+            "mask"
+          ]
+        },
+        "prompt": {
+          "$ref": "#/$defs/prompt_text"
+        },
+        "negative_prompt": {
+          "$ref": "#/$defs/prompt_text"
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*:[1-9][0-9]*$"
+        },
+        "safe_area": {
+          "$ref": "#/$defs/safe_area"
+        },
+        "output_asset_id": {
+          "$ref": "#/$defs/id_ref"
+        }
+      }
+    },
+    "theme_soundscape_prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt_id",
+        "role",
+        "prompt",
+        "loopable"
+      ],
+      "properties": {
+        "prompt_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "role": {
+          "enum": [
+            "rain",
+            "wind",
+            "water",
+            "birds",
+            "insects",
+            "footsteps",
+            "fire",
+            "room-tone",
+            "other"
+          ]
+        },
+        "prompt": {
+          "$ref": "#/$defs/prompt_text"
+        },
+        "loopable": {
+          "type": "boolean"
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "output_asset_id": {
+          "$ref": "#/$defs/id_ref"
+        }
+      }
+    },
+    "theme_generation_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "human_review_required",
+        "runtime_generation_allowed",
+        "automatic_publication_allowed",
+        "preserve_provenance",
+        "output_label"
+      ],
+      "properties": {
+        "mode": {
+          "const": "offline-candidate-only"
+        },
+        "human_review_required": {
+          "const": true
+        },
+        "runtime_generation_allowed": {
+          "const": false
+        },
+        "automatic_publication_allowed": {
+          "const": false
+        },
+        "preserve_provenance": {
+          "const": true
+        },
+        "output_label": {
+          "const": "AI 辅助生成的现代艺术化意境设计"
+        }
+      }
+    },
+    "theme_prompt_package_v1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt_package_id",
+        "prompt_package_version",
+        "prompt_language",
+        "source_line_ids",
+        "creative_direction",
+        "semantic_segments",
+        "image_prompts",
+        "generation_policy",
+        "review_checklist"
+      ],
+      "properties": {
+        "prompt_package_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "prompt_package_version": {
+          "const": "1.0.0"
+        },
+        "prompt_language": {
+          "enum": [
+            "zh-Hans",
+            "zh-Hant",
+            "en"
+          ]
+        },
+        "source_line_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "creative_direction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "concept",
+            "historical_boundary",
+            "visual_style",
+            "emotional_arc",
+            "negative_constraints"
+          ],
+          "properties": {
+            "concept": {
+              "$ref": "#/$defs/prompt_text"
+            },
+            "historical_boundary": {
+              "$ref": "#/$defs/prompt_text"
+            },
+            "visual_style": {
+              "$ref": "#/$defs/prompt_text"
+            },
+            "emotional_arc": {
+              "$ref": "#/$defs/prompt_text"
+            },
+            "negative_constraints": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/short_text"
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "semantic_segments": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/theme_semantic_segment"
+          }
+        },
+        "image_prompts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/theme_image_prompt"
+          }
+        },
+        "soundscape_prompts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/theme_soundscape_prompt"
+          }
+        },
+        "generation_policy": {
+          "$ref": "#/$defs/theme_generation_policy"
+        },
+        "review_checklist": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/short_text"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "theme_scene_parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rain",
+        "wind",
+        "mist",
+        "sun",
+        "palette"
+      ],
+      "properties": {
+        "rain": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "wind": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "mist": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "sun": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "particle_density": {
+          "$ref": "#/$defs/normalized_number"
+        },
+        "depth_layers": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "palette": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "background",
+            "ink",
+            "accent"
+          ],
+          "properties": {
+            "background": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$"
+            },
+            "ink": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$"
+            }
+          }
+        }
+      }
+    },
+    "theme_reduced_motion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "static_asset_id",
+        "disable_continuous_motion",
+        "soundscape_behavior",
+        "text_alternative"
+      ],
+      "properties": {
+        "static_asset_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "disable_continuous_motion": {
+          "const": true
+        },
+        "soundscape_behavior": {
+          "enum": [
+            "unchanged",
+            "reduced",
+            "off"
+          ]
+        },
+        "text_alternative": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "theme_id",
+        "name",
+        "expression_label",
+        "recommended_script",
+        "motion_levels"
+      ],
+      "properties": {
+        "theme_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "name": {
+          "$ref": "#/$defs/short_text"
+        },
+        "expression_label": {
+          "const": "现代艺术化意境设计"
+        },
+        "recommended_script": {
+          "enum": [
+            "zh-Hans",
+            "zh-Hant"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "palette": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "motion_levels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "text-only",
+              "low-motion",
+              "immersive"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "accessibility_note": {
+          "$ref": "#/$defs/short_text"
+        },
+        "interpretation_note": {
+          "$ref": "#/$defs/short_text"
+        },
+        "background_asset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "soundscape_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "scene_parameters": {
+          "$ref": "#/$defs/theme_scene_parameters"
+        },
+        "reduced_motion": {
+          "$ref": "#/$defs/theme_reduced_motion"
+        },
+        "prompt_package": {
+          "$ref": "#/$defs/theme_prompt_package_v1"
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "author_context": {
+          "$ref": "#/$defs/author_context"
+        },
+        "weather_season_tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "geography_space_tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "era_atmosphere_tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "mindset_spirit_tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stable_id"
+          },
+          "uniqueItems": true
+        },
+        "mood_interpretation": {
+          "$ref": "#/$defs/short_text"
+        },
+        "interpretation_certainty": {
+          "enum": [
+            "documented",
+            "curated-interpretation",
+            "disputed"
+          ]
+        },
+        "themes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/theme"
+          }
+        }
+      }
+    },
+    "line_note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line_id",
+        "text"
+      ],
+      "properties": {
+        "line_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "text": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "translation_id",
+        "language",
+        "kind",
+        "translator_contributor_id",
+        "version",
+        "lines",
+        "rights_id"
+      ],
+      "properties": {
+        "translation_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "language": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 35,
+          "pattern": "^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
+        },
+        "kind": {
+          "enum": [
+            "literal",
+            "literary"
+          ]
+        },
+        "translator_contributor_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "version": {
+          "$ref": "#/$defs/semver"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/line_note"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "rights_id": {
+          "$ref": "#/$defs/id_ref"
+        }
+      }
+    },
+    "interpretation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "short_summary": {
+          "$ref": "#/$defs/short_text"
+        },
+        "line_notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line_note"
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line_note"
+          }
+        },
+        "key_images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/short_text"
+          },
+          "uniqueItems": true
+        },
+        "cultural_concepts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/short_text"
+          },
+          "uniqueItems": true
+        },
+        "why_it_matters_today": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "asset_type",
+        "asset_id",
+        "claim",
+        "source_ids",
+        "contributor_id"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "asset_type": {
+          "enum": [
+            "text",
+            "text-variant",
+            "historical-audio",
+            "translation",
+            "interpretation",
+            "theme"
+          ]
+        },
+        "asset_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "claim": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "contributor_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "disputed"
+          ]
+        }
+      }
+    },
+    "dispute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dispute_id",
+        "asset_type",
+        "asset_id",
+        "summary",
+        "positions"
+      ],
+      "properties": {
+        "dispute_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "asset_type": {
+          "enum": [
+            "text",
+            "text-variant",
+            "historical-audio",
+            "translation",
+            "interpretation",
+            "theme"
+          ]
+        },
+        "asset_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "summary": {
+          "$ref": "#/$defs/short_text"
+        },
+        "positions": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/non_empty_text"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "issue_id",
+        "asset_type",
+        "asset_id",
+        "summary",
+        "requested_contribution"
+      ],
+      "properties": {
+        "issue_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "asset_type": {
+          "enum": [
+            "text",
+            "text-variant",
+            "historical-audio",
+            "translation",
+            "interpretation",
+            "theme"
+          ]
+        },
+        "asset_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "summary": {
+          "$ref": "#/$defs/short_text"
+        },
+        "requested_contribution": {
+          "$ref": "#/$defs/short_text"
+        },
+        "priority": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    },
+    "collation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "known_disputes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dispute"
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          }
+        }
+      }
+    },
+    "content_credentials": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "c2pa",
+        "synthid",
+        "provider_metadata_preserved"
+      ],
+      "properties": {
+        "c2pa": {
+          "type": "boolean"
+        },
+        "synthid": {
+          "type": "boolean"
+        },
+        "provider_metadata_preserved": {
+          "type": "boolean"
+        }
+      }
+    },
+    "ai_generation_provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "model",
+        "prompt_package_id",
+        "prompt_id",
+        "request_sha256",
+        "output_sha256",
+        "generated_at",
+        "human_review_required",
+        "human_modified",
+        "content_credentials"
+      ],
+      "properties": {
+        "provider": {
+          "$ref": "#/$defs/short_text"
+        },
+        "model": {
+          "$ref": "#/$defs/short_text"
+        },
+        "model_version": {
+          "$ref": "#/$defs/short_text"
+        },
+        "version_unavailable": {
+          "type": "boolean"
+        },
+        "prompt_package_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "prompt_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "input_asset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id_ref"
+          },
+          "uniqueItems": true
+        },
+        "provider_request_id": {
+          "$ref": "#/$defs/short_text"
+        },
+        "request_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "output_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "human_review_required": {
+          "const": true
+        },
+        "human_modified": {
+          "type": "boolean"
+        },
+        "content_credentials": {
+          "$ref": "#/$defs/content_credentials"
+        },
+        "review_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "kind",
+        "path",
+        "media_type",
+        "sha256",
+        "rights_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "kind": {
+          "enum": [
+            "audio",
+            "image",
+            "document",
+            "font"
+          ]
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+        },
+        "media_type": {
+          "type": "string",
+          "pattern": "^[a-z0-9.+-]+/[a-z0-9.+-]+$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "byte_length": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rights_id": {
+          "$ref": "#/$defs/id_ref"
+        },
+        "description": {
+          "$ref": "#/$defs/short_text"
+        },
+        "ai_generation": {
+          "$ref": "#/$defs/ai_generation_provenance"
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rights_id",
+        "license_expression",
+        "attribution"
+      ],
+      "properties": {
+        "rights_id": {
+          "$ref": "#/$defs/stable_id"
+        },
+        "license_expression": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160,
+          "pattern": "^(?:[A-Za-z0-9.+-]+(?: WITH [A-Za-z0-9.+-]+)?|LicenseRef-[A-Za-z0-9.-]+)(?: (?:AND|OR) (?:[A-Za-z0-9.+-]+(?: WITH [A-Za-z0-9.+-]+)?|LicenseRef-[A-Za-z0-9.-]+))*$"
+        },
+        "copyright_holder": {
+          "$ref": "#/$defs/short_text"
+        },
+        "attribution": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "permission_note": {
+          "$ref": "#/$defs/non_empty_text"
+        },
+        "training_allowed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contributors",
+        "sources",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "contributors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/person"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source_ref"
+          }
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "change_note": {
+          "$ref": "#/$defs/short_text"
+        }
+      }
+    }
+  }
+}

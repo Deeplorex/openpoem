@@ -1,0 +1,655 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "song-sushi-dingfengbo-moting-chuanlin-dayesheng",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "定风波·莫听穿林打叶声 MVP 批次 B 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "song-sushi-dingfengbo-moting-chuanlin-dayesheng",
+    "title": "定风波·莫听穿林打叶声",
+    "author": {
+      "name": "苏轼",
+      "dynasty": "北宋",
+      "author_id": "song-sushi"
+    },
+    "genre": "词",
+    "language": "zh",
+    "tags": [
+      "rain",
+      "resilience",
+      "song-ci",
+      "journey"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《定风波 (莫听穿林打叶声)》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用公开通行文本；底本版本、卷次和异文仍待正式内容编辑复核。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库所列小序和通行词文，按语义和词体节奏拆为九行；烟雨之“烟”按来源繁体写法简化为“烟”。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "三月七日，沙湖道中遇雨，雨具先去，同行皆狼狽，余獨不覺。已而遂晴，故作此詞。",
+        "zh_hans": "三月七日，沙湖道中遇雨，雨具先去，同行皆狼狈，余独不觉。已而遂晴，故作此词。",
+        "zh_hant": "三月七日，沙湖道中遇雨，雨具先去，同行皆狼狽，余獨不覺。已而遂晴，故作此詞。",
+        "display_note": "小序"
+      },
+      {
+        "line_id": "l02",
+        "base": "莫聽穿林打葉聲，何妨吟嘯且徐行；",
+        "zh_hans": "莫听穿林打叶声，何妨吟啸且徐行；",
+        "zh_hant": "莫聽穿林打葉聲，何妨吟嘯且徐行；"
+      },
+      {
+        "line_id": "l03",
+        "base": "竹杖芒鞋輕勝馬，誰怕？",
+        "zh_hans": "竹杖芒鞋轻胜马，谁怕？",
+        "zh_hant": "竹杖芒鞋輕勝馬，誰怕？"
+      },
+      {
+        "line_id": "l04",
+        "base": "一蓑烟雨任平生。",
+        "zh_hans": "一蓑烟雨任平生。",
+        "zh_hant": "一蓑烟雨任平生。"
+      },
+      {
+        "line_id": "l05",
+        "base": "料峭春風吹酒醒，微冷、",
+        "zh_hans": "料峭春风吹酒醒，微冷、",
+        "zh_hant": "料峭春風吹酒醒，微冷、"
+      },
+      {
+        "line_id": "l06",
+        "base": "山頭斜照卻相迎；",
+        "zh_hans": "山头斜照却相迎；",
+        "zh_hant": "山頭斜照卻相迎；"
+      },
+      {
+        "line_id": "l07",
+        "base": "回首向來蕭瑟處，歸去、",
+        "zh_hans": "回首向来萧瑟处，归去、",
+        "zh_hant": "回首向來蕭瑟處，歸去、"
+      },
+      {
+        "line_id": "l08",
+        "base": "也無風雨也無晴。",
+        "zh_hans": "也无风雨也无晴。",
+        "zh_hant": "也無風雨也無晴。"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "宋神宗元丰五年三月七日",
+      "place": "黄州沙湖道中",
+      "life_stage": "贬居黄州时期",
+      "event": "途中遇雨后放晴",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "rain",
+      "spring",
+      "clearing"
+    ],
+    "geography_space_tags": [
+      "bamboo-path",
+      "hillside",
+      "journey"
+    ],
+    "era_atmosphere_tags": [
+      "northern-song",
+      "huangzhou-exile"
+    ],
+    "mindset_spirit_tags": [
+      "equanimity",
+      "resilience",
+      "freedom"
+    ],
+    "mood_interpretation": "以一场途中风雨折射贬居时期的自处方式，外部狼狈与内心从容并置。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-bamboo-rain-clearing",
+        "name": "竹雨初晴",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "rain",
+          "bamboo",
+          "clearing"
+        ],
+        "palette": [
+          "bamboo-green",
+          "rain-gray",
+          "warm-sun"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式保留雨声文字提示，关闭快速雨线和强烈光影变化。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "theme-prompt-dingfengbo-shahu-rain",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l02",
+            "l03",
+            "l04",
+            "l05",
+            "l06",
+            "l07",
+            "l08"
+          ],
+          "creative_direction": {
+            "concept": "以沙湖道中遇雨、徐行、酒醒、斜照与回望构成从骤雨到通透的连续体验。核心不是战胜风雨，而是在风雨、微冷和斜照之间保持从容。",
+            "historical_boundary": "只使用可由作品和可靠资料支持的北宋南方山野、竹杖、芒鞋与春雨线索。人物保持远景且不声称复原苏轼真实容貌、具体衣饰或历史现场。",
+            "visual_style": "当代水墨与克制矿物色结合，宣纸肌理，墨灰、宋瓷青和冷绿色为主，斜照仅提供少量暖色。画面安静、留白充足，可叠加程序化雨、雾、风和光照。",
+            "emotional_arc": "雨声突起但不惊惶，徐行时逐渐舒展；谁怕与任平生坚定而不高亢；料峭和微冷短暂收束；斜照带来温度；最终在回望中抵达也无风雨也无晴的平静。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得出现现代雨伞、现代建筑、塑料制品或清晰人物肖像",
+              "不得生成诗句、书法、印章、Logo、水印或界面文字",
+              "不得采用仙侠、影视海报、旅游宣传或夸张神圣光效",
+              "不得出现雷暴、战争、宫殿或与作品无关的宏大奇观"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "rain-arrives",
+              "line_ids": [
+                "l02"
+              ],
+              "phrases": [
+                "莫听",
+                "穿林",
+                "打叶声"
+              ],
+              "meaning": "雨声穿林打叶，外部环境骤然变化，但主体不被惊扰。",
+              "emotion": "稳定、清醒",
+              "scene_cues": [
+                "春雨落在竹叶",
+                "湿润山路",
+                "远山薄雾"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "walking-calmly",
+              "line_ids": [
+                "l02"
+              ],
+              "phrases": [
+                "何妨",
+                "吟啸",
+                "且徐行"
+              ],
+              "meaning": "在风雨中主动保持从容，以步行的节奏展开空间。",
+              "emotion": "舒展、从容",
+              "scene_cues": [
+                "远景行旅者缓步",
+                "竹梢随风",
+                "山路向远处延伸"
+              ],
+              "intensity": 0.52
+            },
+            {
+              "segment_id": "lightness-and-courage",
+              "line_ids": [
+                "l03",
+                "l04"
+              ],
+              "phrases": [
+                "竹杖",
+                "芒鞋",
+                "轻胜马",
+                "谁怕",
+                "一蓑烟雨",
+                "任平生"
+              ],
+              "meaning": "简朴行装转化为精神上的轻盈，反问与烟雨共同扩大主体的从容。",
+              "emotion": "坚定但不张扬",
+              "scene_cues": [
+                "竹杖与草鞋仅作远景暗示",
+                "人物缩小",
+                "烟雨空间扩大"
+              ],
+              "intensity": 0.76
+            },
+            {
+              "segment_id": "cold-awakening",
+              "line_ids": [
+                "l05"
+              ],
+              "phrases": [
+                "料峭春风",
+                "吹酒醒",
+                "微冷"
+              ],
+              "meaning": "春风带来身体上的清冷与意识上的清醒，情绪短暂收束。",
+              "emotion": "清冷、内敛",
+              "scene_cues": [
+                "雨势减弱",
+                "冷风穿林",
+                "雾气稍浓"
+              ],
+              "intensity": 0.42
+            },
+            {
+              "segment_id": "slanting-light",
+              "line_ids": [
+                "l06"
+              ],
+              "phrases": [
+                "山头",
+                "斜照",
+                "却相迎"
+              ],
+              "meaning": "云隙后的斜光不是戏剧性救赎，而是途中自然出现的一点温度。",
+              "emotion": "温暖、克制",
+              "scene_cues": [
+                "山头云隙",
+                "一道柔和斜光",
+                "湿叶弱反光"
+              ],
+              "intensity": 0.48
+            },
+            {
+              "segment_id": "looking-back",
+              "line_ids": [
+                "l07",
+                "l08"
+              ],
+              "phrases": [
+                "回首",
+                "向来",
+                "萧瑟处",
+                "归去",
+                "也无风雨",
+                "也无晴"
+              ],
+              "meaning": "回望已经走过的来路，风雨和晴光都不再构成最终判断。",
+              "emotion": "平静、通透、无执",
+              "scene_cues": [
+                "回望来路",
+                "远景展开",
+                "雨和斜光共同淡去"
+              ],
+              "intensity": 0.28
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为苏轼《定风波·莫听穿林打叶声》创作现代艺术化中国诗词意境背景。北宋南方山野春日，雨后的竹林山路，一位身份不确定的远景行旅者持竹杖缓步，人物很小且没有清晰面孔。竹叶残留雨水，远山被薄雾遮掩，云层裂开后有一道克制斜光照向来路。风格为当代水墨与克制矿物色，宣纸肌理，墨灰、宋瓷青、冷绿色为主，少量暖光。人物位于左下三分之一，中央和右侧留出安静区域，远近景分层，便于前端叠加雨、雾、风和光照。这是现代艺术化意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代雨伞、现代建筑、塑料制品、宫殿、战争、雷电、仙侠、影视海报、旅游宣传、夸张金光、清晰人脸或具体历史人物肖像。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用定风波沙湖雨霁主题的水墨场景，改为竖向移动端构图。远景行旅者、湿润山路、竹林、薄雾和克制斜光都位于中央安全区域；上方与下方留出足够空间放置网页控件。保持墨灰、宋瓷青和冷绿色，不增加新人物或叙事元素。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图简单裁切，不要文字、书法、Logo、可见水印、现代物件、清晰人脸、仙侠效果或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成定风波沙湖雨霁主题的静态低动态终帧：雨已经停止，竹叶和山路仍湿润，薄雾稳定，云隙斜光柔和，远景行旅者回望来路。构图清晰、对比度克制，不依赖动画也能表达从风雨走向平静的情绪。",
+              "negative_prompt": "不要运动模糊、雨丝、粒子轨迹、闪烁反光、文字、Logo、可见水印或清晰人物面孔。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-rain-on-bamboo",
+              "role": "rain",
+              "prompt": "生成可无缝循环的南方春雨环境声独立音轨：中等雨势落在竹叶和湿润土路上，近处叶片雨滴清晰，远处雨幕柔和。不要雷声、音乐、人声、动物叫声或室内混响，动态范围克制，适合作为诗词朗读下方的低音量环境层。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-wind-through-bamboo",
+              "role": "wind",
+              "prompt": "生成可无缝循环的竹林春风独立音轨：轻到中等风穿过竹叶，偶有竹梢摩擦，但没有暴风、断裂声、雨声、音乐或人声。声音自然、稀疏，不遮盖普通话朗读。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-after-rain-birds",
+              "role": "birds",
+              "prompt": "生成可无缝循环的雨后山野疏鸟独立音轨：雨停后的远处少量本地林鸟鸣叫，间隔宽松，带极轻的湿润林地底噪。不要热带鸟群、旋律化编排、音乐、水声、人声或夸张立体声移动。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段与所引用诗句一致",
+            "确认画面没有被表述为历史现场或诗意唯一解释",
+            "检查生成资产不存在文字错误、可见供应商水印和不适当现代物件",
+            "保留供应商来源凭据、请求摘要、输出摘要和人工修改记录",
+            "确认图片与环境声许可允许展示、格式转换、缓存和公开分发",
+            "验证桌面、移动、低动态和纯文本降级均可使用",
+            "由非生成提交人完成人工视觉或听觉审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "词人把道中遇雨写成面对人生风雨的姿态：不逃避，不夸饰，在风雨与晴明之间保持自在。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "小序交代真实行旅处境，是全词心境转折的入口。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "雨打林叶本可惊扰行人，词人却选择吟啸徐行。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "竹杖芒鞋与马形成反差，轻便与自在压过富贵排场。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "一蓑烟雨既是眼前雨景，也成为平生自处的象征。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l05",
+        "text": "春寒吹醒酒意，身体感受重新回到现实。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l06",
+        "text": "斜阳迎面，把前半阕的风雨转成开朗光线。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l07",
+        "text": "回望萧瑟来处，情绪已不被风雨牵引。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l08",
+        "text": "风雨和晴明都被放下，形成超越得失的结句。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "吟啸：吟诗长啸，表示从容自适。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "料峭：形容春寒微厉。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "萧瑟处：刚才风雨吹打的地方，也可引申为人生逆境。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "穿林雨声",
+      "竹杖芒鞋",
+      "山头斜照"
+    ],
+    "cultural_concepts": [
+      "贬谪文学",
+      "旷达",
+      "词体小序"
+    ],
+    "why_it_matters_today": "它让现代读者看到，面对不可控的风雨时，人的尊严可以来自步伐、语气和选择。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "On the seventh day of the third month, on the road to Shahu, rain overtook us; the rain gear had gone ahead, and the others were distressed, but I scarcely noticed. Soon it cleared, so I wrote this lyric."
+          },
+          {
+            "line_id": "l02",
+            "text": "Do not heed the sound of rain beating through the woods; why not chant and whistle, walking slowly on?"
+          },
+          {
+            "line_id": "l03",
+            "text": "A bamboo staff and straw sandals feel lighter than a horse. What is there to fear?"
+          },
+          {
+            "line_id": "l04",
+            "text": "In one straw cloak of misty rain, I entrust my whole life."
+          },
+          {
+            "line_id": "l05",
+            "text": "A sharp spring wind wakes me from wine, slightly cold."
+          },
+          {
+            "line_id": "l06",
+            "text": "The slanting sun over the hill comes to greet me."
+          },
+          {
+            "line_id": "l07",
+            "text": "Turning back to the bleak place just passed, I go home."
+          },
+          {
+            "line_id": "l08",
+            "text": "There is neither wind and rain, nor clear weather."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "song-sushi-dingfengbo-moting-chuanlin-dayesheng",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句和底本归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "song-sushi-dingfengbo-moting-chuanlin-dayesheng",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁和异文后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "interpretation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "苏轼《定风波·莫听穿林打叶声》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA MVP batch B content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《定风波 (莫听穿林打叶声)》，作者苏轼，页面载 1082 年作。",
+        "url": "https://zh.wikisource.org/wiki/%E5%AE%9A%E9%A2%A8%E6%B3%A2_(%E8%8E%AB%E8%81%BD%E7%A9%BF%E6%9E%97%E6%89%93%E8%91%89%E8%81%B2)",
+        "accessed_at": "2026-07-26",
+        "note": "公开文本来源；正式发布前仍须人工核对具体版本和标点。"
+      }
+    ],
+    "created_at": "2026-07-26T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建 MVP 批次 B 候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《定风波·莫听穿林打叶声》现代普通话 AI 基础朗读，作者苏轼。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：成熟男声或中性声均可，温和、清澈、从容，有雨后放晴的松弛感，不做豪放喊诵。\n节奏与停顿：小序略快而平实；正文每行后停 500-700ms；“谁怕？”轻轻上扬后短停；结句放慢，尾音自然收束。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：“芒鞋”“料峭”“萧瑟”读准现代普通话；不要把“烟雨”读成夸张戏腔。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "calm",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

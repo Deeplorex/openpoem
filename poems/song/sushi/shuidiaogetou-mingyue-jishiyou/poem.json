@@ -1,0 +1,617 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "song-sushi-shuidiaogetou-mingyue-jishiyou",
+  "package_version": "0.2.0",
+  "package_rights_id": "rights-package-data",
+  "submission": {
+    "kind": "create",
+    "summary": "水调歌头·明月几时有 MVP 批次 C 候选数据包，包含正文、简繁、意境、解读、英文直译和现代普通话 TTS 提示。",
+    "declared_ai_assistance": true,
+    "ai_assistance_note": "结构化整理、英文直译、分句解读和 TTS 导演提示由开发 AI 辅助生成，正文据公开来源核对，公开前需人工审校。"
+  },
+  "poem": {
+    "poem_id": "song-sushi-shuidiaogetou-mingyue-jishiyou",
+    "title": "水调歌头·明月几时有",
+    "author": {
+      "name": "苏轼",
+      "dynasty": "北宋",
+      "author_id": "song-sushi"
+    },
+    "genre": "词",
+    "language": "zh",
+    "tags": [
+      "moon",
+      "mid-autumn",
+      "family",
+      "song-ci"
+    ]
+  },
+  "text": {
+    "base_witness_id": "witness-wikisource",
+    "witnesses": [
+      {
+        "witness_id": "witness-wikisource",
+        "title": "维基文库《水调歌头·明月几时有》通行文本",
+        "source_refs": [
+          "source-wikisource"
+        ],
+        "date_note": "本候选包采用公开通行文本；底本版本、卷次和异文仍待正式内容编辑复核。",
+        "responsibility": "ResonA Codex content pass 录入并做简繁行对齐；不声明为平台正式底本。",
+        "rights_id": "rights-ancient-text"
+      }
+    ],
+    "edition_note": "采用维基文库通行文本，含小序，按词意拆为八行。",
+    "lines": [
+      {
+        "line_id": "l01",
+        "base": "丙辰中秋，歡飲達旦，大醉，作此篇，兼懷子由。",
+        "zh_hans": "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。",
+        "zh_hant": "丙辰中秋，歡飲達旦，大醉，作此篇，兼懷子由。",
+        "display_note": "小序"
+      },
+      {
+        "line_id": "l02",
+        "base": "明月幾時有？把酒問青天。",
+        "zh_hans": "明月几时有？把酒问青天。",
+        "zh_hant": "明月幾時有？把酒問青天。"
+      },
+      {
+        "line_id": "l03",
+        "base": "不知天上宮闕，今夕是何年。",
+        "zh_hans": "不知天上宫阙，今夕是何年。",
+        "zh_hant": "不知天上宮闕，今夕是何年。"
+      },
+      {
+        "line_id": "l04",
+        "base": "我欲乘風歸去，又恐瓊樓玉宇，高處不勝寒。",
+        "zh_hans": "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。",
+        "zh_hant": "我欲乘風歸去，又恐瓊樓玉宇，高處不勝寒。"
+      },
+      {
+        "line_id": "l05",
+        "base": "起舞弄清影，何似在人間。",
+        "zh_hans": "起舞弄清影，何似在人间。",
+        "zh_hant": "起舞弄清影，何似在人間。"
+      },
+      {
+        "line_id": "l06",
+        "base": "轉朱閣，低綺戶，照無眠。",
+        "zh_hans": "转朱阁，低绮户，照无眠。",
+        "zh_hant": "轉朱閣，低綺戶，照無眠。"
+      },
+      {
+        "line_id": "l07",
+        "base": "不應有恨，何事長向別時圓？",
+        "zh_hans": "不应有恨，何事长向别时圆？",
+        "zh_hant": "不應有恨，何事長向別時圓？"
+      },
+      {
+        "line_id": "l08",
+        "base": "人有悲歡離合，月有陰晴圓缺，此事古難全。",
+        "zh_hans": "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+        "zh_hant": "人有悲歡離合，月有陰晴圓缺，此事古難全。"
+      },
+      {
+        "line_id": "l09",
+        "base": "但願人長久，千里共嬋娟。",
+        "zh_hans": "但愿人长久，千里共婵娟。",
+        "zh_hant": "但願人長久，千里共嬋娟。"
+      }
+    ],
+    "script_review": {
+      "status": "pending",
+      "reviewer_contributor_ids": [
+        "resona-content-codex"
+      ],
+      "note": "已做机器辅助简繁对应检查；公开发布前需由人工编辑复核。"
+    },
+    "variants": []
+  },
+  "scene": {
+    "author_context": {
+      "time": "宋神宗熙宁九年丙辰中秋",
+      "place": "密州",
+      "life_stage": "任密州知州并怀念弟弟苏辙时期",
+      "source_ids": [
+        "source-wikisource"
+      ]
+    },
+    "weather_season_tags": [
+      "moon-night",
+      "mid-autumn"
+    ],
+    "geography_space_tags": [
+      "moon",
+      "palace",
+      "human-world"
+    ],
+    "era_atmosphere_tags": [
+      "northern-song"
+    ],
+    "mindset_spirit_tags": [
+      "longing",
+      "acceptance",
+      "reunion-wish"
+    ],
+    "mood_interpretation": "从问月、欲归天上，到承认人月难全，最终化为千里共月的祝愿。",
+    "interpretation_certainty": "curated-interpretation",
+    "themes": [
+      {
+        "theme_id": "theme-midautumn-shared-moon",
+        "name": "千里婵娟",
+        "expression_label": "现代艺术化意境设计",
+        "recommended_script": "zh-Hant",
+        "tags": [
+          "moon",
+          "festival",
+          "family"
+        ],
+        "palette": [
+          "moon-white",
+          "night-blue",
+          "warm-gold"
+        ],
+        "motion_levels": [
+          "text-only",
+          "low-motion",
+          "immersive"
+        ],
+        "accessibility_note": "低动态模式关闭月光大幅移动，保留清晰字幕和中秋意象。",
+        "interpretation_note": "主题用于帮助用户进入作品意境，不表示历史现场复原或唯一解释。",
+        "prompt_package": {
+          "prompt_package_id": "prompt-midautumn-shared-moon",
+          "prompt_package_version": "1.0.0",
+          "prompt_language": "zh-Hans",
+          "source_line_ids": [
+            "l02",
+            "l03",
+            "l04",
+            "l05",
+            "l06",
+            "l07",
+            "l08",
+            "l09"
+          ],
+          "creative_direction": {
+            "concept": "围绕《水调歌头·明月几时有》的“千里婵娟”主题展开，以把酒问月、琼楼玉宇、千里婵娟为视觉锚点。从问月、欲归天上，到承认人月难全，最终化为千里共月的祝愿。",
+            "historical_boundary": "只采用诗文、已列来源和作者处境中可支持的线索：宋神宗熙宁九年丙辰中秋；密州；任密州知州并怀念弟弟苏辙时期。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节；画面不得声称复原真实历史现场或提供唯一解释。",
+            "visual_style": "采用当代水墨、纸本颗粒与克制的空间分层，主色依据 moon-white、night-blue、warm-gold。保留足够留白供正文和播放器叠加，动态元素必须可拆分并有静态降级。",
+            "emotional_arc": "这首词将中秋饮酒、怀弟与人生离合联系起来，是节日传播和跨文化解释的核心作品。",
+            "negative_constraints": [
+              "不得表现为历史现场复原或诗意唯一解释",
+              "不得生成作者真实肖像、虚构文物、史料或学术证据",
+              "不得出现现代物件、错误文字、书法、印章、Logo 或可见水印",
+              "不得采用影视海报、仙侠、游戏战斗或旅游宣传构图",
+              "不得让装饰遮挡诗文、播放器或无障碍控件"
+            ]
+          },
+          "semantic_segments": [
+            {
+              "segment_id": "segment-l02-l03",
+              "line_ids": [
+                "l02",
+                "l03"
+              ],
+              "phrases": [
+                "明月几时有？把酒问青天。",
+                "不知天上宫阙，今夕是何年。"
+              ],
+              "meaning": "举酒问月，开篇直入宇宙与情感；想象天上宫阙，不知今夕何年",
+              "emotion": "安静、澄明",
+              "scene_cues": [
+                "把酒问月",
+                "诗句画面：明月几时有？把酒问青天。",
+                "诗句画面：不知天上宫阙，今夕是何年。"
+              ],
+              "intensity": 0.44
+            },
+            {
+              "segment_id": "segment-l04-l05",
+              "line_ids": [
+                "l04",
+                "l05"
+              ],
+              "phrases": [
+                "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。",
+                "起舞弄清影，何似在人间。"
+              ],
+              "meaning": "想乘风归去，又怕天上寒冷；起舞与影相伴，还是人间更亲近",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "琼楼玉宇",
+                "诗句画面：我欲乘风归去，又恐琼楼玉宇，高处不胜寒。",
+                "诗句画面：起舞弄清影，何似在人间。"
+              ],
+              "intensity": 0.34
+            },
+            {
+              "segment_id": "segment-l06-l07",
+              "line_ids": [
+                "l06",
+                "l07"
+              ],
+              "phrases": [
+                "转朱阁，低绮户，照无眠。",
+                "不应有恨，何事长向别时圆？"
+              ],
+              "meaning": "月光转过楼阁低照门户，照见无眠之人；质问月为何总在离别时圆",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "千里婵娟",
+                "诗句画面：转朱阁，低绮户，照无眠。",
+                "诗句画面：不应有恨，何事长向别时圆？"
+              ],
+              "intensity": 0.68
+            },
+            {
+              "segment_id": "segment-l08-l09",
+              "line_ids": [
+                "l08",
+                "l09"
+              ],
+              "phrases": [
+                "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+                "但愿人长久，千里共婵娟。"
+              ],
+              "meaning": "承认人有离合、月有圆缺，自古难以周全；愿人长久，即使千里也能共赏明月",
+              "emotion": "低回、凝重",
+              "scene_cues": [
+                "把酒问月",
+                "诗句画面：人有悲欢离合，月有阴晴圆缺，此事古难全。",
+                "诗句画面：但愿人长久，千里共婵娟。"
+              ],
+              "intensity": 0.68
+            }
+          ],
+          "image_prompts": [
+            {
+              "prompt_id": "image-master-wide",
+              "purpose": "background-master",
+              "prompt": "为北宋苏轼《水调歌头·明月几时有》创作“千里婵娟”现代艺术化诗词背景。核心意象为把酒问月、琼楼玉宇、千里婵娟；环境线索参考宋神宗熙宁九年丙辰中秋；密州；任密州知州并怀念弟弟苏辙时期。采用当代水墨、克制矿物色与纸本肌理，色彩依据 moon-white、night-blue、warm-gold，建立清晰前中远景。人物如确有必要只作身份不确定的远景剪影，不出现清晰面孔、作者肖像或未经文本支持的服饰细节。主体视觉放在左下或边缘，中央至右侧保持安静留白，便于叠加诗文，并允许前端分别控制风、雨、水、雾、光等效果。这是编辑性的现代意境设计，不是历史现场复原。",
+              "negative_prompt": "不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-mobile",
+              "purpose": "background-mobile",
+              "prompt": "沿用《水调歌头·明月几时有》“千里婵娟”主题和把酒问月、琼楼玉宇、千里婵娟，重新设计竖向移动端构图。关键意象集中在中下部并保持层次，上下方为标题、诗文和播放器保留连续安全区域；保持 moon-white、night-blue、warm-gold 与当代水墨纸本风格，不增加原诗没有的新人物或新事件。这是现代艺术化意境设计。",
+              "negative_prompt": "不要把宽图机械裁切；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "4:5",
+              "safe_area": {
+                "x": 0.1,
+                "y": 0.08,
+                "width": 0.8,
+                "height": 0.84
+              }
+            },
+            {
+              "prompt_id": "image-reduced-motion",
+              "purpose": "reduced-motion",
+              "prompt": "生成《水调歌头·明月几时有》“千里婵娟”主题的静态低动态终帧，以把酒问月、琼楼玉宇、千里婵娟表达完整诗意。画面边缘清晰、对比克制，不依赖粒子、雨线、闪烁、水波或镜头移动也能成立，并为正文保留稳定留白。",
+              "negative_prompt": "不要运动模糊、粒子轨迹、闪烁高光或必须依赖动画才能理解的元素；不要文字、书法、印章、Logo、可见水印、现代建筑、现代交通、塑料制品、清晰人脸、影视海报、仙侠奇观、夸张神圣光效或历史复原声明。",
+              "aspect_ratio": "3:2",
+              "safe_area": {
+                "x": 0.42,
+                "y": 0.08,
+                "width": 0.5,
+                "height": 0.84
+              }
+            }
+          ],
+          "soundscape_prompts": [
+            {
+              "prompt_id": "sound-wind",
+              "role": "wind",
+              "prompt": "为《水调歌头·明月几时有》“千里婵娟”主题制作现代艺术化环境声候选。生成可无缝循环的自然风声独立层，强弱变化缓慢、空间开阔，不加入人声、音乐、现代机械或灾难化风暴效果。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            },
+            {
+              "prompt_id": "sound-room",
+              "role": "room-tone",
+              "prompt": "为《水调歌头·明月几时有》“千里婵娟”主题制作现代艺术化环境声候选。生成可无缝循环的安静室内底噪层，保留轻微空气与木质空间感，不加入对白、脚步、器乐或现代设备声。作为朗读下方的低音量独立分层，不声称复原历史现场。",
+              "loopable": true,
+              "duration_seconds": 45
+            }
+          ],
+          "generation_policy": {
+            "mode": "offline-candidate-only",
+            "human_review_required": true,
+            "runtime_generation_allowed": false,
+            "automatic_publication_allowed": false,
+            "preserve_provenance": true,
+            "output_label": "AI 辅助生成的现代艺术化意境设计"
+          },
+          "review_checklist": [
+            "核对每个语义分段、关键意象和提示词均可追溯到所引用诗句或已列来源",
+            "确认画面与环境声没有被表述为历史现场、作者真实形象或诗意唯一解释",
+            "检查图片不存在错误文字、可见水印、现代物件、畸变人物和文化误置",
+            "检查环境声不含朗读、对白、版权不明旋律、现代机械声或伪造历史音景",
+            "保留供应商、模型、请求摘要、输出摘要、内容凭据和人工修改记录",
+            "确认桌面、移动、低动态、纯文本和关闭环境声时均可完整使用",
+            "由非生成提交人完成视觉、听觉、权利、安全和无障碍审核后再进入发布流程"
+          ]
+        }
+      }
+    ]
+  },
+  "interpretation": {
+    "short_summary": "这首词将中秋饮酒、怀弟与人生离合联系起来，是节日传播和跨文化解释的核心作品。",
+    "line_notes": [
+      {
+        "line_id": "l01",
+        "text": "小序交代中秋饮酒和怀念子由。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "举酒问月，开篇直入宇宙与情感。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "想象天上宫阙，不知今夕何年。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l04",
+        "text": "想乘风归去，又怕天上寒冷。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l05",
+        "text": "起舞与影相伴，还是人间更亲近。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l06",
+        "text": "月光转过楼阁低照门户，照见无眠之人。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l07",
+        "text": "质问月为何总在离别时圆。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l08",
+        "text": "承认人有离合、月有圆缺，自古难以周全。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l09",
+        "text": "愿人长久，即使千里也能共赏明月。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "line_id": "l01",
+        "text": "子由：苏轼弟苏辙的字。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l02",
+        "text": "宫阙：宫殿。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      },
+      {
+        "line_id": "l03",
+        "text": "婵娟：美好的月色，也可借指月亮。",
+        "source_ids": [
+          "source-wikisource"
+        ]
+      }
+    ],
+    "key_images": [
+      "把酒问月",
+      "琼楼玉宇",
+      "千里婵娟"
+    ],
+    "cultural_concepts": [
+      "中秋",
+      "手足之情",
+      "宋词"
+    ],
+    "why_it_matters_today": "它把不能相聚的人安放在同一轮月光下，仍是节日祝愿最有力量的表达之一。",
+    "translations": [
+      {
+        "translation_id": "trans-en-literal-v1",
+        "language": "en",
+        "kind": "literal",
+        "translator_contributor_id": "resona-ai-draft-translator",
+        "version": "0.1.0",
+        "lines": [
+          {
+            "line_id": "l01",
+            "text": "In the Mid-Autumn of Bingchen, I drank happily until dawn, became very drunk, wrote this piece, and also thought of Ziyou."
+          },
+          {
+            "line_id": "l02",
+            "text": "When did the bright moon first appear? Holding wine, I ask the blue sky."
+          },
+          {
+            "line_id": "l03",
+            "text": "I do not know in the palaces of heaven what year tonight may be."
+          },
+          {
+            "line_id": "l04",
+            "text": "I wish to ride the wind and return, yet fear those jade towers and jeweled halls, where the heights are too cold to bear."
+          },
+          {
+            "line_id": "l05",
+            "text": "I rise and dance, playing with my clear shadow; how is it like being among humans?"
+          },
+          {
+            "line_id": "l06",
+            "text": "It turns past red towers, lowers by carved windows, and shines on the sleepless."
+          },
+          {
+            "line_id": "l07",
+            "text": "It should have no hatred; why is it always round at times of parting?"
+          },
+          {
+            "line_id": "l08",
+            "text": "People have sorrow and joy, separation and reunion; the moon has dimness, brightness, fullness and lack. This has been hard to make complete since ancient times."
+          },
+          {
+            "line_id": "l09",
+            "text": "May people live long; a thousand miles apart, may we share this lovely moon."
+          }
+        ],
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "rights_id": "rights-ai-assisted-translation-draft"
+      }
+    ]
+  },
+  "collation": {
+    "evidence": [
+      {
+        "evidence_id": "evidence-public-text-source",
+        "asset_type": "text",
+        "asset_id": "song-sushi-shuidiaogetou-mingyue-jishiyou",
+        "claim": "本包正文依据公开文库页面录入为候选采用文本；异文、断句和底本归属仍需人工研校。",
+        "source_ids": [
+          "source-wikisource"
+        ],
+        "contributor_id": "resona-content-codex",
+        "confidence": "medium"
+      }
+    ],
+    "known_disputes": [],
+    "issues": [
+      {
+        "issue_id": "issue-formal-base-witness",
+        "asset_type": "text",
+        "asset_id": "song-sushi-shuidiaogetou-mingyue-jishiyou",
+        "summary": "尚未补充可作为正式平台底本的具体整理本、卷次、页码和编辑责任确认。",
+        "requested_contribution": "请内容编辑依据可靠整理本复核正文、标点、简繁和异文后再送审。",
+        "priority": "high"
+      },
+      {
+        "issue_id": "issue-tts-human-review",
+        "asset_type": "translation",
+        "asset_id": "trans-en-literal-v1",
+        "summary": "英文直译和 TTS 提示均为 AI 辅助候选，需要人工译审和逐句试听。",
+        "requested_contribution": "请译审人员确认译文准确性，并由音频运营生成现代普通话音频后按正文复核。",
+        "priority": "medium"
+      }
+    ]
+  },
+  "rights": [
+    {
+      "rights_id": "rights-ancient-text",
+      "license_expression": "LicenseRef-Public-Domain-Ancient-Text",
+      "attribution": "苏轼《水调歌头·明月几时有》；公开来源见 provenance.sources，结构化录入见本包贡献记录。",
+      "permission_note": "古代作品正文按公版内容处理；现代整理、标点、译文和平台结构化成果需独立记录权利。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-ai-assisted-translation-draft",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA AI-assisted translation draft",
+      "permission_note": "英文直译草稿仅作为候选内容，公开前需人工译审确认。",
+      "training_allowed": false
+    },
+    {
+      "rights_id": "rights-package-data",
+      "license_expression": "CC-BY-4.0",
+      "copyright_holder": "ResonA contributors",
+      "attribution": "ResonA MVP batch C content package",
+      "permission_note": "允许复制、修改和导入结构化数据，但须保留署名和变更说明。",
+      "training_allowed": false
+    }
+  ],
+  "provenance": {
+    "contributors": [
+      {
+        "contributor_id": "resona-content-codex",
+        "display_name": "ResonA Codex content pass",
+        "role": "editor",
+        "identity_note": "AI 辅助整理候选数据，不构成专家审校身份，需人工复核。"
+      },
+      {
+        "contributor_id": "resona-ai-draft-translator",
+        "display_name": "ResonA AI-assisted translation draft",
+        "role": "translator",
+        "identity_note": "英文直译草稿由开发 AI 辅助生成，公开前需人工译审。"
+      },
+      {
+        "contributor_id": "resona-tts-director",
+        "display_name": "ResonA TTS direction draft",
+        "role": "contributor",
+        "identity_note": "现代普通话 TTS 导演提示草稿，供 MiniMax 等供应商生成后人工试听。"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "source-wikisource",
+        "citation": "维基文库《水调歌头 (明月几时有)》，作者苏轼。",
+        "url": "https://zh.wikisource.org/wiki/水調歌頭_(明月幾時有)",
+        "accessed_at": "2026-07-26",
+        "note": "公开文本来源；正式发布前仍须人工核对具体版本和标点。"
+      }
+    ],
+    "created_at": "2026-07-26T00:00:00+08:00",
+    "updated_at": "2026-07-27T00:00:00+08:00",
+    "change_note": "创建 MVP 批次 C 候选结构化数据包。 升级至 ROPP 0.2.0，新增 Theme Prompt Package 1.0.0、诗句语义分段、背景图与环境声候选生成提示；所有输出仍须人工审核。"
+  },
+  "extensions": {
+    "x-resona-tts-prompts": {
+      "provider_targets": [
+        "minimax",
+        "qwen"
+      ],
+      "language": "zh-Hans",
+      "audio_nature": "modern-mandarin-ai-baseline",
+      "status": "draft-needs-human-review",
+      "prompt_version": "0.1.0",
+      "full_prompt": "请生成《水调歌头·明月几时有》现代普通话 AI 基础朗读，作者苏轼。\n性质标注：现代普通话基础朗读，不得模拟历史音、方言、戏曲腔或专家复原。\n声音方向：温润、明净、带节日月色和亲情牵挂，情绪由问到释然。\n节奏与停顿：小序平实；问句自然上扬；“人有悲欢离合”放慢；末句温柔收束。\n技术要求：全篇完整，无漏句、无重复、无背景音乐、无环境声、无混响夸张；输出 WAV；音量稳定；句读处自然停顿。\n特别注意：“宫阙”“琼楼玉宇”“不胜寒”“婵娟”读准；不要唱成歌曲。\n生成后必须由人工按已批准正文逐句试听复核，确认无错读、漏读、截断和异常噪声后才可进入审核。",
+      "parameters": {
+        "format": "wav",
+        "speed": 0.9,
+        "pitch": 0,
+        "emotion": "warm",
+        "background_audio": false,
+        "historical_pronunciation": false
+      },
+      "review_checklist": [
+        "逐句核对已批准正文，无漏句、错句、重复或截断。",
+        "确认只使用现代普通话，不得加入历史音、方言或戏曲腔。",
+        "确认语速、停顿、情绪和音量适合学习者跟读。",
+        "确认 WAV 完整性、资产扫描和权利元数据后再提交审核。"
+      ]
+    }
+  }
+}

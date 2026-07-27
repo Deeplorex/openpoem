@@ -10,13 +10,22 @@ import { fileURLToPath } from "node:url";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, "..");
-const defaultSchemaPath = path.join(
-  repoRoot,
-  "schema",
-  "v0.1",
-  "poem-package.schema.json"
-);
+const schemaPaths = new Map([
+  [
+    "0.1.0",
+    path.join(repoRoot, "schema", "v0.1", "poem-package.schema.json")
+  ],
+  [
+    "0.2.0",
+    path.join(repoRoot, "schema", "v0.2", "poem-package.schema.json")
+  ]
+]);
 const defaultPoemsDir = path.join(repoRoot, "poems");
+const defaultPromptTemplatesDir = path.join(
+  repoRoot,
+  "templates",
+  "theme-prompt-package-v1"
+);
 
 function valueType(value) {
   if (value === null) return "null";
@@ -113,6 +122,9 @@ function validateAgainstSchema(
   if (typeof value === "number") {
     if (schema.minimum !== undefined && value < schema.minimum) {
       errors.push(`${pointer}: smaller than ${schema.minimum}`);
+    }
+    if (schema.maximum !== undefined && value > schema.maximum) {
+      errors.push(`${pointer}: greater than ${schema.maximum}`);
     }
   }
 
@@ -217,6 +229,20 @@ function collectDefinitions(pkg) {
     add(item.soundscape_id, "soundscape");
   }
   for (const item of pkg.scene?.themes ?? []) add(item.theme_id, "theme");
+  for (const theme of pkg.scene?.themes ?? []) {
+    const promptPackage = theme.prompt_package;
+    if (!promptPackage) continue;
+    add(promptPackage.prompt_package_id, "theme prompt package");
+    for (const segment of promptPackage.semantic_segments ?? []) {
+      add(segment.segment_id, "theme semantic segment");
+    }
+    for (const prompt of [
+      ...(promptPackage.image_prompts ?? []),
+      ...(promptPackage.soundscape_prompts ?? [])
+    ]) {
+      add(prompt.prompt_id, "theme generation prompt");
+    }
+  }
   for (const item of pkg.interpretation?.translations ?? []) {
     add(item.translation_id, "translation");
   }
@@ -262,13 +288,22 @@ function semanticValidation(pkg) {
   const assetIds = new Set(
     (pkg.assets ?? []).map((item) => item.asset_id)
   );
+  const assetsById = new Map(
+    (pkg.assets ?? []).map((item) => [item.asset_id, item])
+  );
+  const soundscapeIds = new Set(
+    (pkg.sound?.soundscapes ?? []).map((item) => item.soundscape_id)
+  );
+  const promptPackageIds = new Set();
+  const promptIds = new Set();
+  const promptKinds = new Map();
 
   function requireRef(id, set, label) {
     if (id && !set.has(id)) errors.push(`unresolved ${label} reference: ${id}`);
   }
 
   if (pkg.package_id !== pkg.poem?.poem_id) {
-    errors.push("package_id must equal poem.poem_id in v0.1");
+    errors.push("package_id must equal poem.poem_id");
   }
   requireRef(pkg.package_rights_id, rightsIds, "package rights");
   if (
@@ -314,6 +349,76 @@ function semanticValidation(pkg) {
   for (const id of pkg.scene?.author_context?.source_ids ?? []) {
     requireRef(id, sourceIds, "source");
   }
+  for (const theme of pkg.scene?.themes ?? []) {
+    for (const id of theme.background_asset_ids ?? []) {
+      requireRef(id, assetIds, "background asset");
+      if (assetsById.get(id)?.kind !== "image") {
+        errors.push(`theme ${theme.theme_id}: background asset ${id} must be image`);
+      }
+    }
+    for (const id of theme.soundscape_ids ?? []) {
+      requireRef(id, soundscapeIds, "soundscape");
+    }
+    if (theme.reduced_motion?.static_asset_id) {
+      const id = theme.reduced_motion.static_asset_id;
+      requireRef(id, assetIds, "reduced-motion asset");
+      if (assetsById.get(id)?.kind !== "image") {
+        errors.push(
+          `theme ${theme.theme_id}: reduced-motion asset ${id} must be image`
+        );
+      }
+    }
+    const promptPackage = theme.prompt_package;
+    if (!promptPackage) continue;
+    promptPackageIds.add(promptPackage.prompt_package_id);
+    const promptSourceLineIds = new Set(promptPackage.source_line_ids ?? []);
+    const segmentedLineIds = new Set();
+    for (const id of promptPackage.source_line_ids ?? []) {
+      requireRef(id, lineIds, "theme prompt source line");
+    }
+    for (const segment of promptPackage.semantic_segments ?? []) {
+      for (const id of segment.line_ids ?? []) {
+        requireRef(id, lineIds, "theme semantic segment line");
+        if (!promptSourceLineIds.has(id)) {
+          errors.push(
+            `theme ${theme.theme_id}: semantic segment line ${id} is not declared in prompt source_line_ids`
+          );
+        }
+        segmentedLineIds.add(id);
+      }
+    }
+    for (const id of promptSourceLineIds) {
+      if (!segmentedLineIds.has(id)) {
+        errors.push(
+          `theme ${theme.theme_id}: prompt source line ${id} has no semantic segment`
+        );
+      }
+    }
+    for (const prompt of promptPackage.image_prompts ?? []) {
+      promptIds.add(prompt.prompt_id);
+      promptKinds.set(prompt.prompt_id, "image");
+      if (prompt.output_asset_id) {
+        requireRef(prompt.output_asset_id, assetIds, "generated output asset");
+        if (assetsById.get(prompt.output_asset_id)?.kind !== "image") {
+          errors.push(
+            `theme ${theme.theme_id}: image prompt ${prompt.prompt_id} output must be image`
+          );
+        }
+      }
+    }
+    for (const prompt of promptPackage.soundscape_prompts ?? []) {
+      promptIds.add(prompt.prompt_id);
+      promptKinds.set(prompt.prompt_id, "audio");
+      if (prompt.output_asset_id) {
+        requireRef(prompt.output_asset_id, assetIds, "generated output asset");
+        if (assetsById.get(prompt.output_asset_id)?.kind !== "audio") {
+          errors.push(
+            `theme ${theme.theme_id}: soundscape prompt ${prompt.prompt_id} output must be audio`
+          );
+        }
+      }
+    }
+  }
   for (const note of [
     ...(pkg.interpretation?.line_notes ?? []),
     ...(pkg.interpretation?.annotations ?? [])
@@ -357,6 +462,27 @@ function semanticValidation(pkg) {
 
   for (const item of pkg.assets ?? []) {
     requireRef(item.rights_id, rightsIds, "rights");
+    if (!item.ai_generation) continue;
+    requireRef(
+      item.ai_generation.prompt_package_id,
+      promptPackageIds,
+      "theme prompt package"
+    );
+    requireRef(item.ai_generation.prompt_id, promptIds, "generation prompt");
+    const expectedKind = promptKinds.get(item.ai_generation.prompt_id);
+    if (expectedKind && item.kind !== expectedKind) {
+      errors.push(
+        `asset ${item.asset_id}: generation prompt expects ${expectedKind} output`
+      );
+    }
+    for (const id of item.ai_generation.input_asset_ids ?? []) {
+      requireRef(id, assetIds, "generation input asset");
+    }
+    if (item.ai_generation.output_sha256 !== item.sha256) {
+      errors.push(
+        `asset ${item.asset_id}: ai_generation.output_sha256 must match sha256`
+      );
+    }
   }
 
   const prohibitedKeys = new Set([
@@ -427,17 +553,31 @@ async function validateAssets(pkg, packageFile) {
   return errors;
 }
 
-export async function validatePackage(packageFile, schemaFile = defaultSchemaPath) {
-  const [schemaText, packageText] = await Promise.all([
-    readFile(schemaFile, "utf8"),
-    readFile(packageFile, "utf8")
-  ]);
-  const schema = JSON.parse(schemaText);
+export async function validatePackage(packageFile, schemaFile) {
+  const packageText = await readFile(packageFile, "utf8");
   const pkg = JSON.parse(packageText);
+  const selectedSchema =
+    schemaFile ?? schemaPaths.get(pkg.schema_version);
+  if (!selectedSchema) {
+    return [`unsupported schema_version: ${String(pkg.schema_version)}`];
+  }
+  const schema = JSON.parse(await readFile(selectedSchema, "utf8"));
   const errors = validateAgainstSchema(pkg, schema, schema);
   errors.push(...semanticValidation(pkg).errors);
   errors.push(...(await validateAssets(pkg, packageFile)));
   return errors;
+}
+
+export async function validateThemePromptPackage(promptFile) {
+  const schema = JSON.parse(
+    await readFile(schemaPaths.get("0.2.0"), "utf8")
+  );
+  const promptPackage = JSON.parse(await readFile(promptFile, "utf8"));
+  return validateAgainstSchema(
+    promptPackage,
+    schema.$defs.theme_prompt_package_v1,
+    schema
+  );
 }
 
 async function discoverPoemJson(directory) {
@@ -455,14 +595,40 @@ async function discoverPoemJson(directory) {
 
 async function main() {
   const requested = process.argv.slice(2);
-  const files = requested.length
-    ? requested.map((file) => path.resolve(file))
+  const requestedFiles = requested.map((file) => path.resolve(file));
+  const poemFiles = requested.length
+    ? requestedFiles.filter(
+        (file) => !file.startsWith(`${defaultPromptTemplatesDir}${path.sep}`)
+      )
     : await discoverPoemJson(defaultPoemsDir);
+  const promptFiles = requested.length
+    ? requestedFiles.filter((file) =>
+        file.startsWith(`${defaultPromptTemplatesDir}${path.sep}`)
+      )
+    : (await readdir(defaultPromptTemplatesDir, { withFileTypes: true }))
+        .filter((entry) => entry.isFile() && entry.name.endsWith(".json"))
+        .map((entry) => path.join(defaultPromptTemplatesDir, entry.name));
 
   let failed = false;
-  for (const file of files) {
+  for (const file of poemFiles) {
     try {
       const errors = await validatePackage(file);
+      if (errors.length) {
+        failed = true;
+        console.error(`FAIL ${path.relative(repoRoot, file)}`);
+        for (const error of errors) console.error(`  - ${error}`);
+      } else {
+        console.log(`PASS ${path.relative(repoRoot, file)}`);
+      }
+    } catch (error) {
+      failed = true;
+      console.error(`FAIL ${path.relative(repoRoot, file)}`);
+      console.error(`  - ${error.message}`);
+    }
+  }
+  for (const file of promptFiles) {
+    try {
+      const errors = await validateThemePromptPackage(file);
       if (errors.length) {
         failed = true;
         console.error(`FAIL ${path.relative(repoRoot, file)}`);
